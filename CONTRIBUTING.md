@@ -53,4 +53,4 @@ npm run build -- artist-work-title
 - Add the work to [中文目录](README.md) and [English catalog](README.en.md). Include a preview and controls. 补充双语目录、预览图与操作说明。
 - Track source files and redistributable assets. Ignore generated pages and caches in [the root ignore file](.gitignore). Put large offline bundles in Releases. 提交源码与可分发素材，通过 Releases 提供离线包。
 
-The first scene's [manifest](scenes/birth-of-venus/scene.json) and [notes](scenes/birth-of-venus/NOTES.md) show how multiple views can share one source image.
+The first scene's [manifest](scenes/birth-of-venus-gpt6.3a/scene.json) and [notes](scenes/birth-of-venus-gpt6.3a/NOTES.md) show how multiple views can share one source image.

@@ -32,8 +32,8 @@
 
 ```sh
 npm ci
-npm test -- birth-of-venus
-npm run build -- birth-of-venus
+npm test -- birth-of-venus-gpt6.3a
+npm run build -- birth-of-venus-gpt6.3a
 ```
 
 - `sculpt.mjs` 使用断面、体积场和 Marching Cubes 生成 `venus.bin`，包含 87,380 个顶点和 174,760 个三角面。

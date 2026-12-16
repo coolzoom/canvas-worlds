@@ -25,8 +25,8 @@
 
 ```sh
 npm ci
-npm test -- birth-of-venus
-npm run build -- birth-of-venus
+npm test -- birth-of-venus-gpt6.3a
+npm run build -- birth-of-venus-gpt6.3a
 ```
 
 检查脚本验证人数、骨长、网格索引、关节联动及复原结果。构建脚本打包基础体型与权重，并对群像烘焙环境遮蔽。输出仅写入 venus-ensemble.html。

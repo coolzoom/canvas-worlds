@@ -4,9 +4,9 @@
 
 Walk into a painting. Look back at the frame.
 
-[简体中文](README.md) · **English**　/　[Download offline](https://github.com/coolzoom/canvas-worlds/releases/download/v0.1.0/canvas-worlds-birth-of-venus.zip)　/　[Making of](scenes/birth-of-venus/NOTES.md)　/　[Add a scene](CONTRIBUTING.md)
+[简体中文](README.md) · **English**　/　[Download offline](https://github.com/coolzoom/canvas-worlds/releases/download/v0.1.0/canvas-worlds-birth-of-venus.zip)　/　[Making of](scenes/birth-of-venus-gpt6.3a/NOTES.md)　/　[Add a scene](CONTRIBUTING.md)
 
-[![Venus stands on a shell at dawn, surrounded by figures above and below the horizon.](scenes/birth-of-venus/ensemble/preview.png)](https://github.com/coolzoom/canvas-worlds/releases/tag/v0.1.0)
+[![Venus stands on a shell at dawn, surrounded by figures above and below the horizon.](scenes/birth-of-venus-gpt6.3a/ensemble/preview.png)](https://github.com/coolzoom/canvas-worlds/releases/tag/v0.1.0)
 
 </div>
 
@@ -16,7 +16,7 @@ Walk into a painting. Look back at the frame.
 
 | Work | Artist | Views | Resources |
 | --- | --- | --- | --- |
-| [The Birth of Venus](scenes/birth-of-venus/) | William-Adolphe Bouguereau, 1879 | Relief · 360° sculpture · 22 figures | [Notes in Chinese](scenes/birth-of-venus/NOTES.md) · [Source](scenes/birth-of-venus/ensemble/) · [Offline ZIP](https://github.com/coolzoom/canvas-worlds/releases/download/v0.1.0/canvas-worlds-birth-of-venus.zip) |
+| [The Birth of Venus](scenes/birth-of-venus-gpt6.3a/) | William-Adolphe Bouguereau, 1879 | Relief · 360° sculpture · 22 figures | [Notes in Chinese](scenes/birth-of-venus-gpt6.3a/NOTES.md) · [Source](scenes/birth-of-venus-gpt6.3a/ensemble/) · [Offline ZIP](https://github.com/coolzoom/canvas-worlds/releases/download/v0.1.0/canvas-worlds-birth-of-venus.zip) |
 
 ### First visit · The Birth of Venus
 
@@ -24,7 +24,7 @@ Walk into a painting. Look back at the frame.
 
 | Relief | 360° seascape | Pose editor |
 | :---: | :---: | :---: |
-| ![Original painting in its frame](scenes/birth-of-venus/preview.png) | ![The first 360° scene](scenes/birth-of-venus/immersion/preview.png) | ![Skeleton and pose controls](scenes/birth-of-venus/ensemble/pose.png) |
+| ![Original painting in its frame](scenes/birth-of-venus-gpt6.3a/preview.png) | ![The first 360° scene](scenes/birth-of-venus-gpt6.3a/immersion/preview.png) | ![Skeleton and pose controls](scenes/birth-of-venus-gpt6.3a/ensemble/pose.png) |
 | `index.html` | `venus-360.html` | `venus-ensemble.html` |
 | Compare the original with seven depth layers | Explore the shell, ship and temple | Inspect each figure and export a pose or PNG |
 
@@ -32,7 +32,7 @@ In the ensemble, press **3** to see Venus in profile, **4** to look back through
 
 - **Orbit** by dragging. Scroll or pinch to zoom. Space toggles automatic rotation.
 - **Walk** with **M** and WASD. Q / E change elevation. **R** returns to the start.
-- **Pose** with **P**. Choose a figure and a joint. Use 单人环绕 to isolate a figure and 显示骨架 to show the skeleton. 保存画面 exports a clean PNG. 保存姿势 exports all joint offsets to JSON. 载入姿势 loads a [saved pose](scenes/birth-of-venus/notes/pose-example.json).
+- **Pose** with **P**. Choose a figure and a joint. Use 单人环绕 to isolate a figure and 显示骨架 to show the skeleton. 保存画面 exports a clean PNG. 保存姿势 exports all joint offsets to JSON. 载入姿势 loads a [saved pose](scenes/birth-of-venus-gpt6.3a/notes/pose-example.json).
 - **VR** offers a split-screen preview. Immersive WebXR needs a compatible browser in a secure context. Physical headset tracking and controls have yet to be tested.
 
 ## Build from source
@@ -48,11 +48,11 @@ npm test
 npm run build
 ```
 
-Open `scenes/birth-of-venus/venus-ensemble.html`. To build one scene, use `npm run build -- birth-of-venus`.
+Open `scenes/birth-of-venus-gpt6.3a/venus-ensemble.html`. To build one scene, use `npm run build -- birth-of-venus-gpt6.3a`.
 
 ## Add a painting
 
-Each work has its own folder under `scenes/`. A [scene manifest](scenes/birth-of-venus/scene.json) lists the build steps, checks and output pages. See the [contribution guide](CONTRIBUTING.md) for a template.
+Each work has its own folder under `scenes/`. A [scene manifest](scenes/birth-of-venus-gpt6.3a/scene.json) lists the build steps, checks and output pages. See the [contribution guide](CONTRIBUTING.md) for a template.
 
 ## Credits and license
 

@@ -31,8 +31,8 @@
 
 ```sh
 npm ci
-npm test -- birth-of-venus
-npm run build -- birth-of-venus
+npm test -- birth-of-venus-gpt6.3a
+npm run build -- birth-of-venus-gpt6.3a
 ```
 
 生成的 `index.html` 可直接打开，无需启动服务器。Three.js 的 MIT 许可证已随 HTML 一并保存。

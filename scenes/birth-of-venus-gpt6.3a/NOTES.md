@@ -100,11 +100,11 @@
 
 ```sh
 npm ci
-npm test -- birth-of-venus
-npm run build -- birth-of-venus
+npm test -- birth-of-venus-gpt6.3a
+npm run build -- birth-of-venus-gpt6.3a
 ```
 
-三个 HTML 会生成在 `scenes/birth-of-venus/`。[构建脚本](ensemble/build.mjs) 会调用 [pack.mjs](ensemble/pack.mjs) 打包 MakeHuman 数据，运行环境遮蔽计算，再把程序、图片和模型嵌入一个 HTML。它复用 `immersion/` 里的海天、贝壳、建筑与样式文件，不读取单人版的 `venus.bin`。
+三个 HTML 会生成在 `scenes/birth-of-venus-gpt6.3a/`。[构建脚本](ensemble/build.mjs) 会调用 [pack.mjs](ensemble/pack.mjs) 打包 MakeHuman 数据，运行环境遮蔽计算，再把程序、图片和模型嵌入一个 HTML。它复用 `immersion/` 里的海天、贝壳、建筑与样式文件，不读取单人版的 `venus.bin`。
 
 ### 本次验证与保留的限制
 
