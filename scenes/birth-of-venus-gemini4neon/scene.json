@@ -1,0 +1,15 @@
+{
+  "title": "The Birth of Venus (V2 Rebuilt)",
+  "titleZh": "维纳斯的诞生（V2 重制对照版）",
+  "artist": "William-Adolphe Bouguereau",
+  "year": 1879,
+  "preview": "ensemble/preview.png",
+  "build": [
+    "build.mjs",
+    "immersion/sculpt.mjs",
+    "immersion/build.mjs",
+    "ensemble/build.mjs"
+  ],
+  "check": ["ensemble/check.mjs"],
+  "pages": ["venus-ensemble.html", "index.html", "venus-360.html"]
+}

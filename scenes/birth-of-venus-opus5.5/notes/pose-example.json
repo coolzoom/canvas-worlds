@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "scene": "birth-of-venus-opus5.5",
+  "actors": [
+    {
+      "name": "维纳斯",
+      "angles": {
+        "head": [
+          12,
+          -10,
+          0
+        ]
+      }
+    },
+    {
+      "name": "左岸 · 回眸仙女",
+      "angles": {
+        "head": [
+          0,
+          15,
+          0
+        ]
+      }
+    },
+    {
+      "name": "左岸 · 虬髯海神",
+      "angles": {}
+    },
+    {
+      "name": "右岸 · 吹螺海神",
+      "angles": {}
+    },
+    {
+      "name": "右岸 · 花冠仙女",
+      "angles": {}
+    },
+    {
+      "name": "右岸 · 仰望仙女",
+      "angles": {}
+    },
+    {
+      "name": "前景 · 号角海神",
+      "angles": {}
+    },
+    {
+      "name": "海豚 · 执缰小爱神",
+      "angles": {
+        "upperarm01.R": [
+          -20,
+          0,
+          25
+        ]
+      }
+    },
+    {
+      "name": "海豚 · 俯卧小爱神",
+      "angles": {}
+    },
+    {
+      "name": "天顶 · 持炬",
+      "angles": {}
+    },
+    {
+      "name": "天顶 · 酣睡",
+      "angles": {}
+    },
+    {
+      "name": "天顶 · 拥吻（左）",
+      "angles": {}
+    },
+    {
+      "name": "天顶 · 拥吻（右）",
+      "angles": {}
+    },
+    {
+      "name": "东云 · 张弓",
+      "angles": {}
+    },
+    {
+      "name": "东云 · 举掌",
+      "angles": {}
+    },
+    {
+      "name": "东云 · 云后",
+      "angles": {}
+    },
+    {
+      "name": "东云 · 枕臂",
+      "angles": {}
+    },
+    {
+      "name": "东云 · 掩身",
+      "angles": {}
+    },
+    {
+      "name": "西云 · 探身",
+      "angles": {}
+    },
+    {
+      "name": "西云 · 回望",
+      "angles": {}
+    },
+    {
+      "name": "西云 · 托腮",
+      "angles": {}
+    },
+    {
+      "name": "西云 · 相依",
+      "angles": {}
+    }
+  ]
+}

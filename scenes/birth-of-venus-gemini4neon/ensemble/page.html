@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>维纳斯的诞生 · 22 人海上群像与调姿（V2）</title>
+  <style>/*STYLE*/</style>
+</head>
+<body class="loading">
+  <svg style="display:none" aria-hidden="true">
+    <symbol id="ic-shell" viewBox="0 0 36 28"><path d="M18 24 C10 24 4 17 4 11 C4 6 10 3 18 3 C26 3 32 6 32 11 C32 17 26 24 18 24 Z M18 24 L18 3 M18 24 L11 4 M18 24 L25 4 M18 24 L6 8 M18 24 L30 8" stroke-width="1.3" stroke-linecap="round"/></symbol>
+    <symbol id="ic-pose" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.2" stroke-width="1.7"/><path d="M6 10h12M12 10v5m0 0-3 6m3-6 3 6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ic-sound" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ic-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke-width="1.7"/></symbol>
+    <symbol id="ic-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-width="1.7"/><path d="M9.5 9.5a2.6 2.6 0 0 1 5 .8c0 1.7-2.5 2-2.5 3.7M12 17.5h.01" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="ic-full" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ic-vr" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="10" rx="3" stroke-width="1.7"/><circle cx="8" cy="12" r="2" stroke-width="1.5"/><circle cx="16" cy="12" r="2" stroke-width="1.5"/></symbol>
+    <symbol id="ic-orbit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-width="1.6"/><ellipse cx="12" cy="12" rx="9" ry="3.8" stroke-width="1.4"/></symbol>
+    <symbol id="ic-walk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-width="1.6"/><polygon points="10,10 16,8 14,14 8,16" stroke-width="1.5"/></symbol>
+    <symbol id="ic-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="ic-play" viewBox="0 0 24 24"><polygon points="6,4 20,12 6,20" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+
+  <canvas id="viewport"></canvas>
+
+  <header class="topbar hud">
+    <div class="title-badge">
+      <svg><use href="#ic-shell"/></svg>
+      <div>
+        <div class="title-zh">维纳斯的诞生</div>
+        <div class="title-en">LA NAISSANCE DE VÉNUS · ENSEMBLE V2</div>
+      </div>
+    </div>
+    <div class="top-controls">
+      <button id="btn-pose" class="pill-btn" type="button" aria-pressed="false"><svg><use href="#ic-pose"/></svg>人物调姿</button>
+      <div class="pill-group">
+        <button id="btn-audio" class="pill-btn" type="button" aria-pressed="false" title="开关海浪声"><svg><use href="#ic-sound"/></svg></button>
+        <button id="btn-clean" class="pill-btn" type="button" title="隐藏界面 (H)"><svg><use href="#ic-eye"/></svg></button>
+        <button id="btn-help" class="pill-btn" type="button" title="操作说明"><svg><use href="#ic-help"/></svg></button>
+        <button id="btn-full" class="pill-btn" type="button" title="全屏 (F)"><svg><use href="#ic-full"/></svg></button>
+      </div>
+      <button id="btn-vr" class="pill-btn" type="button"><svg><use href="#ic-vr"/></svg>进入 VR</button>
+    </div>
+  </header>
+
+  <aside id="pose-panel" class="hud" hidden aria-label="人物调姿面板">
+    <div class="studio-head">
+      <h2>人物调姿</h2>
+      <button id="btn-close-pose" class="studio-close" type="button" aria-label="关闭面板">×</button>
+    </div>
+    <label class="field-row">
+      <span>人物</span>
+      <select id="actor"></select>
+    </label>
+    <label class="field-row">
+      <span>关节</span>
+      <select id="joint"></select>
+    </label>
+    <div class="slider-row">
+      <label for="rx">俯仰</label>
+      <input id="rx" type="range" min="-90" max="90" step="1" value="0">
+      <output id="rx-val">0°</output>
+    </div>
+    <div class="slider-row">
+      <label for="ry">转向</label>
+      <input id="ry" type="range" min="-90" max="90" step="1" value="0">
+      <output id="ry-val">0°</output>
+    </div>
+    <div class="slider-row">
+      <label for="rz">侧倾</label>
+      <input id="rz" type="range" min="-90" max="90" step="1" value="0">
+      <output id="rz-val">0°</output>
+    </div>
+
+    <div class="btn-grid-3">
+      <button id="btn-focus" class="studio-btn" type="button">移近</button>
+      <button id="solo" class="studio-btn" type="button" aria-pressed="false">单人环绕</button>
+      <button id="btn-skel" class="studio-btn" type="button" aria-pressed="false">显示骨架</button>
+    </div>
+    <div class="btn-grid-2">
+      <button id="btn-reset-actor" class="studio-btn" type="button">复原此人</button>
+      <button id="btn-snap" class="studio-btn primary" type="button">保存画面 ↓</button>
+    </div>
+    <div class="btn-grid-2">
+      <button id="btn-save-pose" class="studio-btn" type="button">保存姿势</button>
+      <button id="btn-load-pose" class="studio-btn" type="button">载入姿势</button>
+    </div>
+    <input id="poseFile" type="file" accept=".json,application/json" hidden>
+    <div id="fileNote">刷新后复原。保存姿势可记录全组 22 人关节微调量，保存画面可导出无界面 PNG。</div>
+  </aside>
+
+  <div class="bottom-left hud">
+    <div class="place-counter"><span id="place-num">01</span><span class="line"></span><span id="place-total">09</span></div>
+    <div class="place-row">
+      <span id="place-name">海上群像</span>
+      <button id="btn-prev" class="circle-btn" type="button" aria-label="上一项">‹</button>
+      <button id="btn-next" class="circle-btn" type="button" aria-label="下一项">›</button>
+    </div>
+  </div>
+
+  <nav class="bottom-dock hud" aria-label="相机控制">
+    <button id="btn-orbit" class="dock-btn" type="button" aria-pressed="true"><svg><use href="#ic-orbit"/></svg>环绕</button>
+    <button id="btn-free" class="dock-btn" type="button" aria-pressed="false"><svg><use href="#ic-walk"/></svg>漫游</button>
+    <span class="dock-sep"></span>
+    <button id="btn-zoom-out" class="dock-btn icon" type="button" aria-label="拉远">−</button>
+    <button id="btn-zoom-in" class="dock-btn icon" type="button" aria-label="拉近">+</button>
+    <button id="btn-reset" class="dock-btn icon" type="button" aria-label="复位 (R)"><svg><use href="#ic-reset"/></svg></button>
+    <span class="dock-sep"></span>
+    <button id="btn-auto" class="dock-btn" type="button" aria-pressed="false"><svg><use href="#ic-play"/></svg><span>自动环游</span></button>
+  </nav>
+
+  <div class="compass hud" aria-hidden="true">
+    <div class="compass-dial">
+      <span class="n">N</span><span class="e">E</span><span class="s">S</span><span class="w">W</span>
+      <div id="compass-needle"></div>
+    </div>
+    <span id="compass-deg">000°</span>
+  </div>
+
+  <div id="hint"></div>
+  <button id="btn-exit-clean" type="button" hidden>显示界面</button>
+
+  <div id="modal-help" class="modal-bg" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="群像操作说明">
+      <header>
+        <h2>22 人海上群像 · 操作说明</h2>
+        <button id="close-help" class="close" type="button" aria-label="关闭">×</button>
+      </header>
+      <ul>
+        <li><strong>九大视点：</strong>按 <strong>1–9</strong> 浏览群像全景、维纳斯、女神侧影（3）、回望群像（4）、云中行列、海螺与花冠、远海风帆、神殿晨光、海上画廊对照原画（9）。</li>
+        <li><strong>人物调姿：</strong>按 <strong>P</strong> 打开调姿面板，可选全部 22 位角色、切换「单人环绕」与「显示骨架」，微调 12 处主要关节，导出无界面 PNG 或读写 JSON 姿势文件。</li>
+        <li><strong>漫游与环绕：</strong><strong>M</strong> 切换环绕 / 漫游（WASD 移动，Q / E 升降），<strong>空格</strong> 自动环游，<strong>R</strong> 复位起点，<strong>H</strong> 隐藏界面。</li>
+      </ul>
+    </div>
+  </div>
+
+  <!--ASSETS-->
+  <script>/*APP*/</script>
+</body>
+</html>

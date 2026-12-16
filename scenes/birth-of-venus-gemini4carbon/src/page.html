@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>维纳斯的诞生 · 奥赛沙龙互动浮雕</title>
+  <style>/*STYLE*/</style>
+</head>
+<body class="loading">
+  <svg style="display:none" aria-hidden="true">
+    <symbol id="s-shell" viewBox="0 0 36 28"><path d="M18 24 C10 24 4 17 4 11 C4 6 10 3 18 3 C26 3 32 6 32 11 C32 17 26 24 18 24 Z M18 24 L18 3 M18 24 L11 4 M18 24 L25 4 M18 24 L6 8 M18 24 L30 8" stroke-width="1.3" stroke-linecap="round"/></symbol>
+    <symbol id="s-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-width="1.7"/><path d="M9.5 9.5a2.6 2.6 0 0 1 5 .8c0 1.7-2.5 2-2.5 3.7M12 17.5h.01" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="s-fs" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <main id="stage" aria-label="维纳斯的诞生互动浮雕">
+    <canvas id="wall-glow"></canvas>
+    <canvas id="salon-dust"></canvas>
+    <div id="flat-frame">
+      <img id="painting" alt="威廉·布格罗《维纳斯的诞生》（1879）高清原画" src="data:image/jpeg;base64,__PAINTING__">
+    </div>
+    <div id="gl-stage"></div>
+  </main>
+
+  <header class="header">
+    <div class="crest">
+      <svg><use href="#s-shell"/></svg>
+      <span class="crest-zh">沙龙画廊 · 互动浮雕</span>
+      <span class="crest-div"></span>
+      <span class="crest-fr">SALON D'ORSAY · RELIEF</span>
+    </div>
+    <div class="header-btns">
+      <button id="open-keys" class="link-btn" type="button"><svg><use href="#s-help"/></svg>操作指南</button>
+      <button id="btn-fs" class="link-btn" type="button"><svg><use href="#s-fs"/></svg>全屏</button>
+    </div>
+  </header>
+
+  <aside class="label-card">
+    <div class="cat-tag">1879 · 布面油画 · RF 253</div>
+    <h1>维纳斯的诞生</h1>
+    <div class="fr">La Naissance de Vénus</div>
+    <div class="author-zh">威廉·阿道夫·布格罗</div>
+    <div class="author-fr">William-Adolphe Bouguereau (1825–1905)</div>
+    <button id="open-info" class="card-cta" type="button">馆藏与浮雕档案 &nbsp;→</button>
+  </aside>
+
+  <nav class="spots" aria-label="局部细读">
+    <div class="spots-hdr">细节导览</div>
+    <button class="spot-btn" type="button" aria-pressed="false"><canvas width="144" height="144"></canvas><span>维纳斯</span></button>
+    <button class="spot-btn" type="button" aria-pressed="false"><canvas width="144" height="144"></canvas><span>天顶火炬</span></button>
+    <button class="spot-btn" type="button" aria-pressed="false"><canvas width="144" height="144"></canvas><span>吹螺海神</span></button>
+    <button class="spot-btn" type="button" aria-pressed="false"><canvas width="144" height="144"></canvas><span>海豚双童</span></button>
+  </nav>
+
+  <div class="tour-bar" role="region" aria-label="导览切换">
+    <span id="tour-label"></span>
+    <button id="t-prev" type="button">← 上一处</button>
+    <button id="t-next" type="button">下一处 →</button>
+    <button id="t-back" type="button">返回全画</button>
+  </div>
+
+  <footer class="footer">
+    <div class="tips">
+      <span>拖动改变视角</span>
+      <span>滚轮缩放至 900%</span>
+      <span>按住 Shift 放大时倾斜</span>
+    </div>
+    <div class="toolbar">
+      <button id="m-stereo" class="tb-btn" type="button" aria-pressed="true">立体</button>
+      <button id="m-clay" class="tb-btn" type="button" aria-pressed="false" title="查看七层石膏素描浮雕起伏">素描浮雕</button>
+      <button id="m-flat" class="tb-btn" type="button" aria-pressed="false">原画</button>
+      <span class="tb-sep"></span>
+      <button id="z-out" class="tb-btn sq" type="button" aria-label="缩小">−</button>
+      <span id="zoom-readout">100%</span>
+      <button id="z-in" class="tb-btn sq" type="button" aria-label="放大">+</button>
+      <button id="btn-home" class="tb-btn sq" type="button" aria-label="复位正面">↺</button>
+      <span class="tb-sep"></span>
+      <button id="btn-orbit" class="tb-btn" type="button" aria-pressed="false"><span class="lbl">自动环视</span></button>
+    </div>
+    <div id="depth-box" class="depth-box">
+      <span>景深</span>
+      <input id="depth-range" type="range" min="0" max="100" value="76" aria-label="浮雕景深">
+      <span id="depth-readout">76%</span>
+    </div>
+  </footer>
+
+  <div id="notice" role="status" aria-live="polite"></div>
+
+  <div id="dlg-info" class="overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-label="馆藏与浮雕档案">
+      <header>
+        <h2>馆藏与七层浮雕说明</h2>
+        <button class="x" type="button" data-dismiss="dlg-info" aria-label="关闭">×</button>
+      </header>
+      <p><strong>原作信息：</strong>威廉·布格罗《维纳斯的诞生》（1879），布面油画，300 × 215 厘米，巴黎奥赛博物馆藏（RF 253）。</p>
+      <p><strong>高清影像：</strong>嵌入维基共享资源 4014 × 5670 像素公有领域照片（Photo RMN – Hervé Lewandowski）。</p>
+      <p><strong>立体与素描浮雕：</strong>将全画由远及近构建为七层透视补偿网格，使用多尺度金字塔扩散补齐视差露出的遮挡窄带，并提供<strong>「素描浮雕」</strong>模式直接检视不依赖明暗像素的几何雕塑体积。</p>
+    </div>
+  </div>
+
+  <div id="dlg-keys" class="overlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-label="操作指南">
+      <header>
+        <h2>操作指南</h2>
+        <button class="x" type="button" data-dismiss="dlg-keys" aria-label="关闭">×</button>
+      </header>
+      <ul>
+        <li><strong>视角与缩放：</strong>拖动改变视角（±24° / ±13°），双击或滚轮最高放大至 900%；放大时拖动平移，按住 <strong>Shift</strong> 拖动倾斜视角。</li>
+        <li><strong>三种视图：</strong>「立体」显示带油画罩光高光的七层彩色浮雕，「素描浮雕」显示石膏几何形体，「原画」显示未变形高清照片。</li>
+        <li><strong>快捷键：</strong>数字键 <strong>1–4</strong> 切换局部导览，<strong>空格</strong> 自动环视，<strong>R</strong> 复位，<strong>F</strong> 全屏，<strong>Esc</strong> 退出导览。</li>
+      </ul>
+    </div>
+  </div>
+
+  <!--CREDITS-->
+  <script>/*VIEWER*/</script>
+</body>
+</html>
