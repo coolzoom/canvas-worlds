@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+dist/
+scenes/birth-of-venus/index.html
+scenes/birth-of-venus/venus-360.html
+scenes/birth-of-venus/venus-ensemble.html
+scenes/birth-of-venus/immersion/venus.bin
+scenes/birth-of-venus/src/painting.png
+scenes/birth-of-venus/src/download.jpeg

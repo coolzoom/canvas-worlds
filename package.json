@@ -1,0 +1,16 @@
+{
+  "name": "canvas-worlds",
+  "version": "0.1.0",
+  "description": "Classical paintings reimagined as interactive 3D worlds in the browser.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/scenes.mjs build",
+    "test": "node scripts/scenes.mjs check",
+    "list": "node scripts/scenes.mjs list"
+  },
+  "dependencies": { "three": "0.172.0" },
+  "devDependencies": { "esbuild": "0.25.12" }
+}

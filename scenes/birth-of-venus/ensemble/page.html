@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#19393e">
+<title>维纳斯的诞生 · 海上群像 360°</title>
+<style>/*STYLE*/</style>
+</head>
+<body class="loading">
+<canvas id="ocean" tabindex="0" aria-label="海上幻境，拖动环绕，滚轮靠近。按 M 切换自由漫游。"></canvas>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true">
+<defs>
+<symbol id="shell" viewBox="0 0 52 46"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round">
+<path d="M25 40C17 35 5 29 2 22Q0 17 4 15Q3 10 9 10Q9 5 15 6Q17 1 22 3Q26 -1 30 3Q35 1 37 6Q43 5 43 10Q49 10 48 15Q52 17 50 22C47 29 35 35 27 40Z"/>
+<path d="M26 40V4M15 6Q24 20 25 39M9 10Q22 26 24 39M4 15Q19 30 23 38M22 3Q25 23 26 39M37 6Q28 20 27 39M43 10Q30 26 28 39M48 15Q33 30 29 38M30 3Q27 23 26 39M16 34L14 40Q18 43 23 40M36 34L38 40Q34 43 29 40M23 41Q26 45 29 41"/>
+</g></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="silent" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l5 6m0-6-5 6"/></symbol>
+<symbol id="glasses" viewBox="0 0 24 24"><path d="M5 5h14q2 0 2.4 3l1 8q0 3-3.4 3h-2.5c-2.4 0-2.4-3-4.5-3s-2.1 3-4.5 3H5q-3.4 0-3.4-3l1-8Q3 5 5 5Z"/><circle cx="7.5" cy="11.5" r="2"/><circle cx="16.5" cy="11.5" r="2"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M3 9V4h5M16 4h5v5M3 15v5h5m8 0h5v-5"/></symbol>
+<symbol id="exit" viewBox="0 0 24 24"><path d="M8 3v6H2m14-6v6h6M8 21v-6H2m14 6v-6h6"/></symbol>
+<symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5 2.2Q12 12.5 12 14m0 3v.1"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="orbitIcon" viewBox="0 0 24 24"><path d="M6 17c-2.5-1-4-2.5-4-4.5C2 9.5 6.5 7 12 7s10 2.5 10 5.5S17.5 18 12 18H9m3-3-3 3 3 3"/><circle cx="12" cy="9" r="5" fill="#223635" fill-opacity=".12"/></symbol>
+<symbol id="walkIcon" viewBox="0 0 24 24"><path d="m3.3 20.7 6.9-10.5 10.5-6.9-6.9 10.5Z"/><circle cx="12" cy="12" r="10.2"/><path d="m10.2 10.2 3.6 3.6"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 .8 6"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4.8Q6 3 7.7 4L20 11q1.5 1 0 2L7.7 20Q6 21 6 19Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.6" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="hide" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3.2"/></symbol>
+<symbol id="touch" viewBox="0 0 24 24"><path d="m8 14-2-2c-2-1.6-4 .2-2.5 2.4L9 21h9c2-2.4 2-6 2-10.5q0-2-3-1-1-3-3.2-1.4-1-2-3.1-1.1V4a1.7 1.7 0 0 0-3.4 0V14M4 5H1m19 0h3"/></symbol>
+</defs>
+</svg>
+<div id="hud">
+ <header>
+  <div class="brand"><svg><use href="#shell"/></svg><div><h1>维纳斯的诞生</h1><p>NAISSANCE DE VÉNUS</p></div></div>
+  <nav>
+   <button id="pose" class="glass" aria-label="人物调姿" title="人物调姿 (P)" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M3 7l9 2 9-2m-9 2v5m-6 7 6-7 6 7"/><circle cx="12" cy="14" r="1.4"/></svg><span>人物调姿</span></button>
+   <div class="glass buttons">
+    <button id="audio" aria-label="开启海浪声" title="开启海浪声" aria-pressed="false"><svg><use href="#silent"/></svg></button>
+    <button id="clean" aria-label="隐藏界面" title="隐藏界面 (H)"><svg><use href="#hide"/></svg></button>
+    <button id="help" aria-label="漫游指南" title="漫游指南"><svg><use href="#info"/></svg></button>
+    <button id="fullButton" aria-label="全屏" title="全屏 (F)"><svg><use href="#full"/></svg></button>
+   </div>
+   <button id="vr" class="glass" aria-label="进入 VR"><svg><use href="#glasses"/></svg><span>进入 VR</span></button>
+  </nav>
+ </header>
+ <section id="atelier" hidden aria-label="人物调姿">
+   <h2>人物调姿</h2><button class="dismiss" id="closePanel" aria-label="关闭调姿"><svg><use href="#close"/></svg></button>
+   <label>人物<select id="actor"></select></label>
+   <label>关节<select id="bone"></select></label>
+   <label class="axis">俯仰<input type="range" id="rx" step="1"><output>0°</output></label>
+   <label class="axis">转向<input type="range" id="ry" step="1"><output>0°</output></label>
+   <label class="axis">侧倾<input type="range" id="rz" step="1"><output>0°</output></label>
+   <div class="pair"><button id="focus">移近</button><button id="solo" aria-pressed="false">单人环绕</button><button id="bones" aria-pressed="false">显示骨架</button></div>
+   <div class="pair"><button id="resetActor">复原此人</button><button id="snapshot">保存画面 ↓</button></div>
+   <div class="pair"><button id="savePose">保存姿势</button><button id="loadPose">载入姿势</button></div>
+   <input type="file" id="poseFile" hidden accept=".json,application/json">
+   <div id="fileNote" role="status"></div>
+   <p>刷新后复原。保存姿势可记录全组角度，保存画面可导出无界面的 PNG。</p>
+ </section>
+ <footer>
+  <div class="place">
+   <div class="count"><span id="current">01</span><i></i><b id="total" style="font-weight:400">09</b></div>
+   <div class="name"><span id="placeName" aria-live="polite">海上群像</span>
+    <button id="prev" aria-label="上一处景观" title="上一处景观"><svg class="flip"><use href="#chevron"/></svg></button>
+    <button id="next" aria-label="下一处景观" title="下一处景观"><svg><use href="#chevron"/></svg></button>
+   </div>
+  </div>
+  <div class="dock glass" aria-label="场景控制">
+    <button id="orbit" aria-pressed="true" title="围绕维纳斯旋转"><svg><use href="#orbitIcon"/></svg>环绕</button>
+    <button id="free" aria-pressed="false" title="自由漫游 (M)"><svg><use href="#walkIcon"/></svg>漫游</button>
+    <i></i>
+    <button id="less" aria-label="远离" title="远离 (−)"><svg><use href="#minus"/></svg></button>
+    <button id="more" aria-label="靠近" title="靠近 (+)"><svg><use href="#plus"/></svg></button>
+    <button id="resetPose" aria-label="回到起点" title="回到起点 (R)"><svg><use href="#reset"/></svg></button>
+    <i></i>
+    <button id="auto" aria-pressed="false" aria-label="自动环游" title="自动环游 (空格)"><svg><use href="#play"/></svg><span>自动环游</span></button>
+  </div>
+  <div class="compass" aria-label="视线方向">
+    <svg viewBox="-50 -50 100 100">
+      <g id="dial" fill="currentColor"><circle r="44" stroke="currentColor" fill="none" stroke-opacity=".43" stroke-width=".8"/>
+       <circle r="41.5" stroke="currentColor" fill="none" stroke-dasharray=".9 4.532" stroke-width="2.8" opacity=".8"/>
+       <text y="-29">N</text><text x="32" y="3">E</text><text y="36">S</text><text x="-32" y="3">W</text>
+      </g>
+      <path d="M0-24 6 4 0 0-6 4Z" fill="#ffe1a3"/><path d="M0 24 6 4 0 0-6 4Z" fill="#fff9e0" opacity=".64"/>
+    </svg>
+    <span id="heading">000°</span>
+  </div>
+ </footer>
+ <div id="hint"><svg><use href="#touch"/></svg><span>拖动环绕 · 滚轮靠近</span></div>
+ <div id="stick" hidden aria-label="漫游方向摇杆"><i></i></div>
+</div>
+<button id="returnUI" class="glass" hidden><svg><use href="#close"/></svg><span>退出沉浸</span></button>
+<div id="veil"></div>
+<div class="intro"><svg><use href="#shell"/></svg><h2>维纳斯的诞生</h2><p id="notice">正在铺开海天与晨光…</p><a id="fallback" hidden href="index.html">查看浮雕版</a></div>
+<dialog id="guide">
+ <form method="dialog"><button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button></form>
+ <small>GALERIE LUMIÈRE &nbsp; / &nbsp; 360°</small>
+ <h2>漫游指南</h2>
+ <dl>
+ <dt>环绕</dt><dd>拖动画面即可绕女神一周。滚轮、双指开合或加减键可以改变距离。按空格自动环游。</dd>
+ <dt>漫游</dt><dd>拖动转头，W A S D 或屏幕摇杆移动，Q 下降、E 升高。按 M 切换模式，按 R 回到起点。</dd>
+ <dt>调姿</dt><dd>按 P 选择人物和关节，用滑杆微调。单人环绕可单独查看角色。可以显示骨架、复原人物，或将当前画面保存为 PNG。</dd>
+ <dt>换景</dt><dd>用左下角的箭头或数字键 1–9，在群像、女神、云中、海螺、远帆、神殿和画廊之间切换。</dd>
+ <dt>沉浸</dt><dd>按 H 隐藏界面，按 F 全屏。海浪声默认关闭，可从右上角开启。</dd>
+ </dl>
+ <p>以布格罗 1879 年的油画为灵感。22 位人物用骨骼摆姿，以彩绘雕塑表现。姿势、侧背及景观为三维再创作。按 9 前往海上画廊对照原画。场景不代表真实的古代遗址。</p>
+ <a href="index.html">打开原作浮雕版 ↗</a>
+</dialog>
+<dialog id="devices">
+ <form method="dialog"><button class="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button></form>
+ <small>IMMERSIVE VIEW</small><h2>进入 VR</h2>
+ <p id="xrNote">正在检测头显支持…</p>
+ <button class="action" id="startXR" disabled>连接 WebXR 头显</button>
+ <button class="action" id="stereo">开启双眼分屏</button>
+ <p>分屏模式在同一屏幕上呈现左右眼画面，可横屏拖动查看。画面未经特定镜片校正，适合预览立体效果。</p>
+</dialog>
+<!--ASSETS-->
+<script>/*APP*/</script></body></html>

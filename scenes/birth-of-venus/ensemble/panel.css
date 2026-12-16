@@ -1,0 +1,41 @@
+#pose{padding:0 16px;min-height:46px;color:#ffe4b2}
+#pose[aria-pressed=true]{background:#f2d5a5;color:#19363a}
+#atelier{position:absolute;right:var(--pad);top:calc(var(--top) + 60px);padding:19px 21px 18px;pointer-events:auto;
+width:272px;max-height:calc(100dvh - var(--top) - 155px);overflow-y:auto;background:linear-gradient(145deg,#193a41ef,#10262ef2);border-radius:18px;border:1px solid #f5d6a64f;box-shadow:0 14px 40px #0f252d33;backdrop-filter:blur(19px);font-size:13px;font-variant-numeric:tabular-nums}
+#atelier h2{color:var(--gold);font-size:19px;margin-bottom:12px}
+#atelier .dismiss{right:11px;top:11px;min-height:32px;min-width:32px}
+#atelier .dismiss svg{width:17px}
+#atelier label{display:flex;align-items:center;gap:12px;margin:10px 0}
+#atelier select{flex:auto;min-width:0;background:#ffffff0b;border:1px solid #ffebc34a;border-radius:8px;font:inherit;color:#fff4db;padding:6px 9px;cursor:pointer}
+#atelier option{background:#193339;color:#fff4db}
+#atelier .axis{color:#f8ecd5;gap:6px;margin:14px 0}
+.axis input{accent-color:#f8d59b;width:100px;min-width:0;flex:auto;cursor:pointer;touch-action:none}
+.axis output{text-align:right;width:36px;color:var(--gold)}
+.pair{display:flex;gap:8px;margin-top:12px}
+.pair button{flex:1;background:#ffffff0b;border:1px solid #faebce40;font-size:12px;min-height:33px;padding:0 6px}
+.pair button[aria-pressed=true],.pair #snapshot{background:var(--gold);color:#142d34}
+#atelier p{color:#bccbca;font-size:12px;margin:12px 0 0}
+@media(max-width:980px){#pose{padding:0 12px}}
+@media(max-width:770px),(max-aspect-ratio:9/10){
+ #pose{padding:0;min-width:38px;min-height:38px}
+ #pose span{display:none}
+ #atelier{top:calc(var(--top) + 48px);width:min(243px,86vw);padding:13px 15px;max-height:calc(100dvh - 163px)}
+ #atelier h2{font-size:17px}#atelier label,#atelier .axis{margin:8px 0}
+ #atelier p{display:none}body.editing .compass,body.editing .place{display:none}
+}
+@media(max-width:480px){#fullButton{display:none}}
+@media(max-width:366px){#audio{display:none}}
+@media(max-height:500px) and (orientation:landscape){
+ #atelier{top:56px;max-height:calc(100dvh - 120px);width:239px;padding:14px}
+ #pose{min-height:38px}#pose span,#atelier p{display:none}
+}
+@media(max-width:770px) and (orientation:portrait){
+ #atelier{top:auto;bottom:calc(var(--bottom) + 71px);width:calc(100vw - var(--pad)*2);display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;}
+ #atelier h2,#atelier .axis,.pair{grid-column:span 2}
+ #atelier label{gap:4px;min-width:0;margin:0}#atelier select{width:0}
+ #atelier h2{margin-bottom:3px}#atelier .axis{margin:0}#atelier .pair{margin:0}
+ #atelier .pair button{min-height:28px}#atelier .dismiss{top:6px}
+ body.editing #stick{display:none}
+}
+
+#fileNote:not(:empty){margin-top:7px;color:var(--gold);font-size:12px}

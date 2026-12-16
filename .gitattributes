@@ -1,0 +1,8 @@
+* text=auto
+*.mjs text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+*.png binary
+*.jpg binary
+# Keep upstream mesh data byte-for-byte, including header comments.
+scenes/*/ensemble/base/** -text -diff -whitespace linguist-vendored

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>维纳斯的诞生 · 布格罗 | 浮光画廊</title>
+<meta name="theme-color" content="#11181e">
+<style>/*STYLE*/</style>
+<!--CREDITS-->
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="shell" viewBox="0 0 52 46">
+ <g stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.25">
+ <path d="M25 40C17 35 5 29 2 22Q0 17 4 15Q3 10 9 10Q9 5 15 6Q17 1 22 3Q26 -1 30 3Q35 1 37 6Q43 5 43 10Q49 10 48 15Q52 17 50 22C47 29 35 35 27 40Z"/>
+ <path d="M26 40V4M15 6Q24 20 25 39M9 10Q22 26 24 39M4 15Q19 30 23 38M22 3Q25 23 26 39M37 6Q28 20 27 39M43 10Q30 26 28 39M48 15Q33 30 29 38M30 3Q27 23 26 39M16 34L14 40Q18 43 23 40M36 34L38 40Q34 43 29 40M23 41Q26 45 29 41"/>
+ </g></symbol>
+<symbol id="guide" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M9 9a3 3 0 1 1 5 2.2Q12 12.5 12 14m0 3v.1"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M3 9V4h5M16 4h5v5M3 15v5h5m8 0h5v-5"/></symbol>
+<symbol id="exit" viewBox="0 0 24 24"><path d="M8 3v6H2m14-6v6h6M8 21v-6H2m14 6v-6h6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M2 5c4-1.6 7-1.2 10 1 3-2.2 6-2.6 10-1v14c-4-1.6-7-1.2-10 1-3-2.2-6-2.6-10-1ZM12 6v14"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="m12 1.8 9 5v10.4l-9 5-9-5V6.8zM3 6.8l9 5.2 9-5.2M12 12v10.2"/></symbol>
+<symbol id="art" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="2"/><circle cx="8" cy="9.5" r="1.6"/><path d="m3 17 5-4 3.5 3 5.5-6 4.5 4.5"/></symbol>
+<symbol id="drag" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M9 5l3-3 3 3M5 9l-3 3 3 3m14-6 3 3-3 3m-10 4 3 3 3-3"/></symbol>
+<symbol id="mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M3 4v6h6M3.3 10a9 9 0 1 1 .8 6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.8Q6 3 7.7 4L20 11q1.5 1 0 2L7.7 20Q6 21 6 19Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.6" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+</defs>
+</svg>
+<div class="room" aria-hidden="true"><canvas id="sky"></canvas><canvas id="dust"></canvas></div>
+<main id="stage" aria-label="维纳斯的诞生，立体互动油画" tabindex="0">
+  <div id="mount"></div>
+  <div class="fallback"><img id="image" alt="布格罗《维纳斯的诞生》，1879 年。维纳斯立于海面上的贝壳，周围环绕着海中人物与云间的小爱神。"></div>
+</main>
+<header>
+ <div class="brand"><svg><use href="#shell"/></svg>浮光画廊<span>GALERIE LUMIÈRE</span></div>
+ <button id="back"><svg class="icon flip"><use href="#arrow"/></svg>返回全画</button>
+ <nav>
+ <button id="infoMobile" aria-label="作品档案"><svg class="icon"><use href="#book"/></svg></button>
+ <button id="help" aria-label="操作指南"><svg class="icon"><use href="#guide"/></svg><span>操作指南</span></button>
+ <i class="divider"></i>
+ <button id="expand" aria-label="全屏" title="全屏 (F)"><svg class="icon"><use href="#full"/></svg><span>全屏</span></button>
+ </nav>
+</header>
+<section class="caption">
+ <div class="metadata"><i></i><span>1879</span><em></em>布面油画</div>
+ <h1>维纳斯的诞生</h1>
+ <p class="french" lang="fr">La Naissance de Vénus</p>
+ <div class="artist">威廉·阿道夫·布格罗<small>William-Adolphe Bouguereau</small></div>
+ <button id="info"><svg class="icon"><use href="#book"/></svg>作品档案<svg class="icon"><use href="#arrow"/></svg></button>
+</section>
+<section class="spots" aria-label="细节导览">
+ <h2>细节导览</h2>
+ <button data-spot="0"><canvas width="234" height="234"></canvas><span>维纳斯</span></button>
+ <button data-spot="1"><canvas width="234" height="234"></canvas><span>云中爱神</span></button>
+ <button data-spot="2"><canvas width="234" height="234"></canvas><span>海螺号角</span></button>
+</section>
+<div class="tour" hidden>
+ <button id="prev" aria-label="上一个细节"><svg class="icon flip"><use href="#arrow"/></svg></button>
+ <span aria-live="polite"></span>
+ <button id="next" aria-label="下一个细节"><svg class="icon"><use href="#arrow"/></svg></button>
+</div>
+<footer>
+  <aside class="tips"><svg class="icon"><use href="#drag"/></svg><span id="dragText">拖动旋转</span><svg class="icon"><use href="#mouse"/></svg>滚轮缩放</aside>
+  <div class="tools" role="group" aria-label="画面控制">
+   <div class="switch">
+    <button id="mode3" aria-pressed="true" title="三维浮雕"><svg class="icon"><use href="#cube"/></svg>立体</button>
+    <button id="mode2" aria-pressed="false" title="高清平面原图"><svg class="icon"><use href="#art"/></svg>原画</button>
+   </div>
+   <i class="divider"></i>
+   <button id="less" aria-label="缩小" title="缩小 (−)"><svg class="icon"><use href="#minus"/></svg></button>
+   <button id="zoom" title="恢复原始大小">100%</button>
+   <button id="more" aria-label="放大" title="放大 (+)"><svg class="icon"><use href="#plus"/></svg></button>
+   <button id="home" aria-label="重置视角" title="重置视角 (R)"><svg class="icon"><use href="#reset"/></svg></button>
+   <i class="divider"></i>
+   <button id="auto" aria-pressed="false" title="自动环视 (空格键)"><svg class="icon"><use href="#play"/></svg><span>自动环视</span></button>
+  </div>
+  <label class="depth"><svg class="icon"><use href="#layers"/></svg>景深<input id="amount" type="range" min="0" max="100" step="1" value="75" aria-label="浮雕景深"><output for="amount">75%</output></label>
+</footer>
+<div id="status" role="status" aria-live="polite"></div>
+<dialog id="archive" aria-labelledby="archiveHeading">
+ <form method="dialog"><button class="dismiss" aria-label="关闭"><svg class="icon"><use href="#close"/></svg></button></form>
+ <div class="metadata"><i></i>作品档案</div>
+ <h2 id="archiveHeading">维纳斯的诞生</h2>
+ <p class="french" lang="fr">Naissance de Vénus</p>
+ <dl>
+ <dt>画家</dt><dd>威廉·阿道夫·布格罗（1825–1905）</dd>
+ <dt>年代</dt><dd>1879 年</dd>
+ <dt>原作</dt><dd>布面油画，300 × 215 厘米</dd>
+ <dt>馆藏</dt><dd>巴黎奥赛博物馆，RF 253</dd>
+ </dl>
+ <p>从左下方的海螺出发，沿着贝壳的弧线向上看。维纳斯的双臂在头顶交叠，云中的小爱神接续了这条曲线。画家用明亮的肤色与两侧的暗部，把目光引向画面中央。</p>
+ <p class="note">立体版以 4014 × 5670 像素的图像为底，按轮廓构建七层浮雕。景深与遮挡处的纹理由单幅画面推算。切换至「原画」即可查看未经立体处理的照片。</p>
+ <div class="links"><a href="https://www.musee-orsay.fr/fr/oeuvres/naissance-de-venus-16649" target="_blank" rel="noopener noreferrer">奥赛博物馆馆藏记录<svg class="icon"><use href="#external"/></svg></a>
+ <a href="https://commons.wikimedia.org/wiki/File%3AWilliam-Adolphe_Bouguereau_%281825-1905%29_-_The_Birth_of_Venus_%281879%29.jpg" target="_blank" rel="noopener noreferrer">图源与授权<svg class="icon"><use href="#external"/></svg></a></div>
+</dialog>
+<dialog id="instructions" aria-labelledby="instructionsHeading">
+ <form method="dialog"><button class="dismiss" aria-label="关闭"><svg class="icon"><use href="#close"/></svg></button></form>
+ <div class="metadata"><i></i>浮光画廊</div>
+ <h2 id="instructionsHeading">操作指南</h2>
+ <dl>
+  <dt>转动</dt><dd>在全画上拖动，或用方向键调整视角。选择「自动环视」可连续变换视角。</dd>
+  <dt>放大</dt><dd>双击局部，或使用滚轮、双指开合与加减键。放大后拖动平移，按住 Shift 拖动可继续转动。</dd>
+  <dt>细看</dt><dd>点击圆形缩略图，直接前往画中细节。用左右箭头切换，按 Esc 或「返回全画」退出。</dd>
+  <dt>景深</dt><dd>调节前后层次的距离。角度越偏，越容易看见景深的变化。</dd>
+  <dt>还原</dt><dd>按 R 键重置视角。选择「原画」可对照平面图像。</dd>
+ </dl>
+ <p class="note">此作品为单幅油画的数字浮雕，视角限于正面左右约 24°、上下约 13°。</p>
+</dialog>
+<script id="data" type="application/octet-stream">__PAINTING__</script>
+<script>/*VIEWER*/</script>
+</body>
+</html>
