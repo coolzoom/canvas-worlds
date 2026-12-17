@@ -1,0 +1,16 @@
+{
+  "title": "Winterhalter Florinda",
+  "titleZh": "芙林达",
+  "artist": "弗朗斯·克萨韦尔·温特哈尔特",
+  "year": "1852",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Bronzino Allegory",
+  "titleZh": "爱的寓意",
+  "artist": "阿尼奥洛·布龙齐诺",
+  "year": "约1545",
+  "preview": "emblem.svg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

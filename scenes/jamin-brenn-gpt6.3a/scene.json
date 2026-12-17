@@ -1,0 +1,16 @@
+{
+  "title": "Jamin Brenn",
+  "titleZh": "布雷恩和他的战利品",
+  "artist": "保罗·约瑟·雅明",
+  "year": "1893",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

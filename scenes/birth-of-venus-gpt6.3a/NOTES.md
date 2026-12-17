@@ -79,7 +79,7 @@
 
 从正面看，人物尽量保留原画里的相对关系。绕到侧面时，前后错开的队列让人看得出彼此距离。云中人物都有独立网格，群像版关闭了初版天幕中的人物图层，以免重复。
 
-[atelier.js](ensemble/atelier.js) 构造发束、花冠、短袍、翅膀、手镯与海螺。海螺两端以嘴和手的位置为参照，长发根部跟随头骨，发梢更多跟随上身。[sea-life.js](ensemble/sea-life.js) 根据手指位置更新海豚缰绳。[light.mjs](ensemble/light.mjs) 从 26 个方向估算人体表面被遮住的程度，预先存下关节、发际和人物接触处的明暗。
+[atelier.js](ensemble/atelier.js) 构造发束、画中仙女的花冠、小天使的短袍与翅膀、海神的海螺。成年人物不再统一加手镯、短裙或头饰。海螺两端以嘴和手的位置为参照，长发根部跟随头骨，发梢更多跟随上身。[sea-life.js](ensemble/sea-life.js) 根据手指位置更新海豚缰绳。[light.mjs](ensemble/light.mjs) 从 26 个方向估算人体表面被遮住的程度，预先存下关节、发际和人物接触处的明暗。
 
 [查看群像背面](ensemble/reverse.png) · [查看手机调姿界面](ensemble/mobile.png)
 

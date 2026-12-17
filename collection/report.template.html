@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>续做进度 · 画境漫游</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f0e7;color:#203432;font:14px/1.6 system-ui,sans-serif;margin:0 auto;padding:30px 4vw 50px;max-width:1600px}a{color:#205b55;text-underline-offset:4px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;letter-spacing:2px;border-bottom:1px solid #baa685;padding:12px 0}h1{font:normal clamp(30px,4vw,54px)/1.2 "Songti SC",serif;margin:30px 0 16px}
+nav,section{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:24px 0}
+section{justify-content:space-between;gap:10px;background:#203b39;color:#f7eed8;padding:22px 28px}section span{min-width:110px}b{display:block;font:30px Georgia,serif;color:#e7c99d}p{max-width:78em;color:#55615d}
+input,select{background:transparent;border:1px solid #bfb7a7;border-radius:4px;color:inherit;font:inherit;padding:9px 12px;max-width:100%}
+#total{margin-left:auto}.scroll{overflow:auto;max-height:70vh;border:1px solid #c9c1ae}
+table{width:100%;border-collapse:separate;border-spacing:0;text-align:left;font-size:13px}th,td{padding:13px 11px;vertical-align:top;border-bottom:1px solid #d4cdbc}th{white-space:nowrap;background:#ebe5d7;position:sticky;top:0;z-index:1;font-weight:600}
+td:first-child,th:first-child{position:sticky;left:0;background:#ebe5d7;z-index:2;min-width:166px}th:first-child{z-index:3}td:nth-child(2),td:nth-child(3){white-space:nowrap}
+td:nth-last-child(2){min-width:170px}td:last-child{min-width:180px}td:nth-child(4),td:nth-child(5),td:nth-child(6){min-width:74px}tr:hover td{background:#fcf9f1}
+small{display:block;color:#736a5b}em{font:italic 15px Georgia;color:#986139;margin-right:7px}.flag{color:#984327;font-weight:500}
+@media(max-width:570px){body{padding:15px}section{padding:15px}td:first-child,th:first-child{min-width:126px;max-width:126px}input{width:100%}}
+</style>
+<header>画 境 漫 游　/　制作档案 <a href="gallery.html">浏览画廊 ↗</a></header>
+<h1>逐幅制作进度</h1>
+<section id="summary"></section>
+<p>点击标题继续查看。离线检查验证页面与交互。角色数按已建模型统计，群像仍需核对人数、姿势和遮挡。第 07、58 件为象征性改编。第 27 件保留原版。</p>
+<nav><input type="search" placeholder="编号、画名、画家或待办事项" aria-label="搜索"><select aria-label="筛选进度"><option value="all">全部作品</option><option value="issue">缺件或待检查</option><option value="small">长边不足 1200 像素</option><option value="notes">有专项复核记录</option><option value="crowd">群像 · 8 人以上</option></select><a href="README.md">续做笔记</a><span id="total"></span></nav>
+<div class="scroll"><table><thead><tr><th>作品</th><th>原图 · 像素</th><th>比对内点</th><th>浮雕</th><th>360°</th><th>离线检查</th><th>下一步</th><th>说明</th></tr></thead><tbody></tbody></table></div>
+<p>“比对内点”表示文章插图与候选图版通过几何检验的特征点数。第 69、70 件原文图像缺失，按馆藏等线索补配。标题和作者沿用文章编号。进度文件可通过项目中的 collection/progress.mjs 更新。</p>
+<script>
+const {rows,found,depth,built,verified}=__REPORT__;
+const input=document.querySelector('input'),filter=document.querySelector('select'),table=document.querySelector('tbody');
+document.querySelector('#summary').innerHTML=[['图源对应',found,70],['互动浮雕',depth,68],['场景入口',built,70],['离线检查',verified,70],['已建角色',rows.reduce((n,r)=>n+r.people,0),0]].map(([k,n,d])=>'<span><b>'+n+(d?' / '+d:'')+'</b>'+k+'</span>').join('');
+function draw(){
+ const items=rows.filter(r=>[r.id,r.title,r.artist,r.next,r.note,r.ref].some(v=>v.includes(input.value.trim()))&&({all:true,issue:!r.verified||!r.sourced||!r.ready,small:r.sources.some(s=>Math.max(s.width,s.height)<1200),notes:r.marked,crowd:r.people>=8})[filter.value]);
+ document.querySelector('#total').textContent=items.length+' / 70';
+ table.innerHTML=items.map(r=>`<tr><td><em>${r.id}</em>${r.ready?'<a href="'+r.href+'">'+r.title+'</a>':r.title}<small>${r.artist}</small></td>
+ <td>${r.sources.map(s=>'<a href="'+s.page+'" target="_blank" rel="noreferrer">'+s.width+' × '+s.height+'</a>').join('<br>')}<small>${r.ref}</small></td>
+ <td>${r.sources.map(s=>s.inliers||'馆藏补配').join(' / ')}</td><td>${r.relief}</td><td>${r.ready?r.people+' 人':'待建'}</td><td>${r.verified?'通过':'待测'}</td><td class="${r.marked?'flag':''}">${r.next}</td><td>${r.note}</td></tr>`).join('');
+}
+input.oninput=filter.onchange=draw;draw();
+</script></html>

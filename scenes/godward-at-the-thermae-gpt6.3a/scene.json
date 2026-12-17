@@ -1,0 +1,16 @@
+{
+  "title": "Godward At The Thermae",
+  "titleZh": "罗马妇女",
+  "artist": "约翰·威廉·戈德沃德",
+  "year": "1909",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

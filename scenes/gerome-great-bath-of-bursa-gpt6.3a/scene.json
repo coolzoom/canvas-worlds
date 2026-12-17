@@ -1,0 +1,16 @@
+{
+  "title": "Gerome Great Bath Of Bursa",
+  "titleZh": "乡下的豪华游泳池",
+  "artist": "让－莱昂·热罗姆",
+  "year": "1885",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

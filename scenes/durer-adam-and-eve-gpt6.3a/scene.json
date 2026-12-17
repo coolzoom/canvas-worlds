@@ -1,0 +1,16 @@
+{
+  "title": "Durer Adam And Eve",
+  "titleZh": "亚当与夏娃",
+  "artist": "阿尔布雷希特·丢勒",
+  "year": "1507",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

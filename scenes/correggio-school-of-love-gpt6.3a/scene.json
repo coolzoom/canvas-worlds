@@ -1,0 +1,16 @@
+{
+  "title": "Correggio School Of Love",
+  "titleZh": "爱神丘比特的教育",
+  "artist": "科雷乔",
+  "year": "约1528",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Rubens Daughters Of Leucippus",
+  "titleZh": "抢夺留希波斯的女儿们",
+  "artist": "彼得·保罗·鲁本斯",
+  "year": "约1617",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

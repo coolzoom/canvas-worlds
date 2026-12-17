@@ -1,0 +1,16 @@
+{
+  "title": "Delacroix Liberty",
+  "titleZh": "自由领导人民",
+  "artist": "德拉克洛瓦",
+  "year": "1830",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

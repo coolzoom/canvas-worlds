@@ -1,0 +1,16 @@
+{
+  "title": "Corot Bather",
+  "titleZh": "梳妆的浴女",
+  "artist": "让·巴蒂斯特·卡米耶·科罗",
+  "year": "1859",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

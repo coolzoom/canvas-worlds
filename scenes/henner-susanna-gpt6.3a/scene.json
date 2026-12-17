@@ -1,0 +1,16 @@
+{
+  "title": "Henner Susanna",
+  "titleZh": "浴中的苏珊娜",
+  "artist": "让·雅克·埃内",
+  "year": "1865",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

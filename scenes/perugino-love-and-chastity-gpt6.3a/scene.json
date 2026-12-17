@@ -1,0 +1,16 @@
+{
+  "title": "Perugino Love And Chastity",
+  "titleZh": "爱与纯洁的战斗",
+  "artist": "佩鲁吉诺",
+  "year": "1505",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

@@ -14,6 +14,10 @@
 
 ## 作品目录
 
+[70 幅作品进度表](PROGRESS.md) · [画廊构建和调姿说明](collection/README.md) · [图版来源](collection/catalog.json)
+
+画廊包含布格罗原场景和 69 件彩绘雕塑习作。每件习作都按人物记录姿势和衣着，07 和 58 为象征性构图。下方离线包仅包含首发版《维纳斯的诞生》。
+
 | 作品 | 艺术家 | 体验 | 资料 |
 | --- | --- | --- | --- |
 | [维纳斯的诞生](scenes/birth-of-venus-gpt6.3a/) | 威廉·布格罗，1879 | 互动浮雕 · 单人环绕 · 22 人群像 | [过程](scenes/birth-of-venus-gpt6.3a/NOTES.md) · [源码](scenes/birth-of-venus-gpt6.3a/ensemble/) · [离线包](https://github.com/coolzoom/canvas-worlds/releases/download/v0.1.0/canvas-worlds-birth-of-venus.zip) |
@@ -37,18 +41,19 @@
 
 ## 从源码运行
 
-使用 Node.js 20 或更高版本。构建脚本会把 Three.js、着色器、模型和纹理打包成独立的 HTML 文件。
+构建整套画廊使用 Node.js 22.12 或更高版本、Python 3、curl 和 macOS 的 sips。恢复脚本按清单下载约 582 MB 图版，逐份校验 SHA-256，再生成浏览纹理。首次下载需要联网。
 
 ```sh
 git clone https://github.com/coolzoom/canvas-worlds.git
 cd canvas-worlds
 npm ci
-npm run list
-npm test
-npm run build
+python3 collection/restore.py
+npm run build -- birth-of-venus-gpt6.3a
+node collection/run.mjs check
+node collection/run.mjs build
 ```
 
-构建后打开 `scenes/birth-of-venus-gpt6.3a/venus-ensemble.html`。也可以通过 `npm run build -- birth-of-venus-gpt6.3a` 单独构建一件作品。
+打开 `collection/gallery.html` 浏览画廊，打开 `collection/progress.html` 查看进度。只构建布格罗版时，在 `npm ci` 后运行 `npm run build -- birth-of-venus-gpt6.3a`，然后打开 `scenes/birth-of-venus-gpt6.3a/venus-ensemble.html`。
 
 ## 增加一件作品
 

@@ -6,3 +6,4 @@
 *.jpg binary
 # Keep upstream mesh data byte-for-byte, including header comments.
 scenes/*/ensemble/base/** -text -diff -whitespace linguist-vendored
+scenes/*-gpt6.3a/relief*.bin binary

@@ -1,0 +1,16 @@
+{
+  "title": "Degas Combing Hair",
+  "titleZh": "梳头女子",
+  "artist": "德加",
+  "year": "约1886",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

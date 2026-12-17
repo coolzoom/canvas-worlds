@@ -1,0 +1,16 @@
+{
+  "title": "Baldung Music And Prudence",
+  "titleZh": "持乐谱和持镜子的女子",
+  "artist": "汉斯·巴尔东·格里恩",
+  "year": "1529",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

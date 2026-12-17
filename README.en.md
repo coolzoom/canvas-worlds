@@ -14,6 +14,10 @@ Walk into a painting. Look back at the frame.
 
 ## Collection
 
+[Track all 70 entries](PROGRESS.md) · [Build and pose guide in Chinese](collection/README.md) · [Image sources](collection/catalog.json)
+
+The gallery includes the Bouguereau scene and 69 painted sculpture studies. The studies record poses and clothing by figure. Entries 07 and 58 use symbolic compositions. The ZIP below contains only the original Birth of Venus release.
+
 | Work | Artist | Views | Resources |
 | --- | --- | --- | --- |
 | [The Birth of Venus](scenes/birth-of-venus-gpt6.3a/) | William-Adolphe Bouguereau, 1879 | Relief · 360° sculpture · 22 figures | [Notes in Chinese](scenes/birth-of-venus-gpt6.3a/NOTES.md) · [Source](scenes/birth-of-venus-gpt6.3a/ensemble/) · [Offline ZIP](https://github.com/coolzoom/canvas-worlds/releases/download/v0.1.0/canvas-worlds-birth-of-venus.zip) |
@@ -37,18 +41,19 @@ In the ensemble, press **3** to see Venus in profile, **4** to look back through
 
 ## Build from source
 
-Use Node.js 20 or later. Each page embeds its code and assets for offline viewing.
+For the full gallery, use Node.js 22.12 or later, Python 3, curl and sips on macOS. The restore step downloads about 582 MB of reference images, checks each SHA-256 digest and prepares the viewing textures.
 
 ```sh
 git clone https://github.com/coolzoom/canvas-worlds.git
 cd canvas-worlds
 npm ci
-npm run list
-npm test
-npm run build
+python3 collection/restore.py
+npm run build -- birth-of-venus-gpt6.3a
+node collection/run.mjs check
+node collection/run.mjs build
 ```
 
-Open `scenes/birth-of-venus-gpt6.3a/venus-ensemble.html`. To build one scene, use `npm run build -- birth-of-venus-gpt6.3a`.
+Open `collection/gallery.html` to browse or `collection/progress.html` to track the work. To build only Bouguereau’s scene, run `npm run build -- birth-of-venus-gpt6.3a` after `npm ci` and open `scenes/birth-of-venus-gpt6.3a/venus-ensemble.html`.
 
 ## Add a painting
 

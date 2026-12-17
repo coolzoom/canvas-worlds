@@ -1,0 +1,16 @@
+{
+  "title": "Ingres Turkish Bath",
+  "titleZh": "土耳其浴室",
+  "artist": "安格尔",
+  "year": "1862",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

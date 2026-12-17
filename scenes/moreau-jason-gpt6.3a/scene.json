@@ -1,0 +1,16 @@
+{
+  "title": "Moreau Jason",
+  "titleZh": "杰森",
+  "artist": "居斯塔夫·莫罗",
+  "year": "1865",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

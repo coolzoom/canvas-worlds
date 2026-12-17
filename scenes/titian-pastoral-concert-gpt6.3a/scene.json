@@ -1,0 +1,16 @@
+{
+  "title": "Titian Pastoral Concert",
+  "titleZh": "田园合奏",
+  "artist": "乔尔乔内和提香",
+  "year": "约1510",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

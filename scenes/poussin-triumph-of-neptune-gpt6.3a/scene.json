@@ -1,0 +1,16 @@
+{
+  "title": "Poussin Triumph Of Neptune",
+  "titleZh": "海神的凯旋",
+  "artist": "普桑",
+  "year": "约1635",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

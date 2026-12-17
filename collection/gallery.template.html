@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>画境漫游 · 七十幅</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f0e7;color:#1e302e;font:14px/1.6 system-ui,sans-serif}
+main{width:min(1440px,91%);margin:auto;padding:35px 0}h1,h2{font-family:"Songti SC","Noto Serif CJK SC",serif;font-weight:500;margin:0}header,footer,.tools,.by{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #baa685;padding:7px 0 19px;letter-spacing:2px}header a{font-size:12px}a{color:inherit;text-decoration:none}
+h1{font-size:clamp(40px,6vw,78px);letter-spacing:.11em;line-height:1.2}section{padding:50px 0 38px}p{margin:10px 0 0;color:#626759}em{color:#95683d;font:italic 17px Georgia;letter-spacing:1px}
+input,select,button{font:inherit;padding:8px 14px;background:transparent;border:1px solid #c9c1ae;border-radius:4px;color:inherit;max-width:100%}button,select{cursor:pointer}button.active{background:#203b39;color:white}
+.tools{margin:0 0 26px;justify-content:flex-start}#count{margin-left:auto}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(252px,100%),1fr));gap:42px 24px}
+figure{margin:0}figure>a:first-child{display:grid;place-items:center;background:#e7e1d5;height:270px;transition:background .3s}figure img{max-width:92%;max-height:236px;box-shadow:0 6px 16px #3723152e;transition:transform .3s}
+figure>a:hover{background:#dfd5c3}figure>a:hover img{transform:scale(1.035)}h2{font-size:21px;line-height:1.35;margin:7px 0}
+.by{font-size:12px;gap:6px;color:#6e6d62}.by a{text-decoration:underline;text-underline-offset:3px}
+footer{margin-top:39px;border-top:1px solid #c9c1ae;padding:24px 0;color:#696553}
+@media(max-width:600px){section{padding:32px 0}.tools{gap:6px}input{width:100%}#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}figure>a:first-child{height:179px}figure img{max-height:158px}h2{font-size:17px}.by{font-size:11px}header{font-size:12px}}
+</style>
+<main><header><b>画 境 漫 游　/　CANVAS WORLDS</b><a href="progress.html">制作进度 ↗</a></header>
+<section><em>Studies in depth　·　01 — 70</em><h1>画布的另一面</h1>
+<p>按原文次序浏览。打开画作，拖动浮雕或切换到 360° 雕塑习作。作品含古典艺术人体表现。</p></section>
+<div class="tools"><input type="search" placeholder="查找编号、画名或画家" aria-label="查找"><select aria-label="布景"><option value="">全部布景</option></select><button>仅看未浏览</button><span id="count"></span></div><div id="cards"></div>
+<footer>原画、立体浮雕与骨骼习作　·　第 07、58 件为象征性改编。<a href="README.md">制作笔记 ↗</a></footer></main>
+<script>
+const works=__CARDS__,q=document.querySelector('input'),area=document.querySelector('select'),btn=document.querySelector('button'),grid=document.querySelector('#cards');
+const seen=new Set();try{for(const n of JSON.parse(localStorage.getItem('cw-seen')||'[]'))seen.add(n)}catch{}
+for(const a of new Set(works.map(w=>w.area)))area.add(new Option(a,a));
+function draw(){
+ const list=works.filter(w=>(!area.value||area.value===w.area)&&(!btn.classList.contains('active')||!seen.has(w.no))&&[String(w.no).padStart(2,'0'),w.artist,w.title,w.year,w.slug].some(s=>s.includes(q.value.trim())));
+ grid.innerHTML=list.map(w=>`<figure><a href="${w.url}"><img loading="lazy" alt="${w.title}" src="${w.thumb}"></a><div class="by" style="margin-top:12px"><em>${String(w.no).padStart(2,'0')}</em><span>${w.area} · ${w.count} 人${seen.has(w.no)?'　✓':''}</span></div><h2><a href="${w.url}">${w.title}</a></h2><div class="by"><span>${w.artist} · ${w.year}</span>${w.sources.map((s,i)=>'<a target="_blank" rel="noreferrer" href="'+s.page+'">图源'+(i?' Ⅱ':'')+' ↗</a>').join('')}</div></figure>`).join('');
+ document.querySelector('#count').textContent=list.length+' / 70';
+ grid.querySelectorAll('figure').forEach((el,i)=>el.querySelectorAll('a:not([target])').forEach(a=>a.onclick=()=>{seen.add(list[i].no);try{localStorage.setItem('cw-seen',JSON.stringify([...seen]))}catch{}}));
+}
+q.oninput=area.onchange=draw;btn.onclick=()=>{btn.classList.toggle('active');draw()};window.onpageshow=draw;draw();
+</script></html>

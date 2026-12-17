@@ -1,0 +1,1963 @@
+[
+  {
+    "no": 1,
+    "slug": "durer-adam-and-eve-gpt6.3a",
+    "title": "亚当与夏娃",
+    "artist": "阿尔布雷希特·丢勒",
+    "year": "1507",
+    "ref": "68c8a329.jpeg",
+    "environment": "garden",
+    "motif": "apple",
+    "cast": [
+      "Mfruit.28.12",
+      "Vfruit.72.-8"
+    ],
+    "sources": [
+      {
+        "path": "originals/01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Adam_and_Eve_%28Prado%29_2.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Albrecht_D%C3%BCrer_-_Adam_and_Eve_(Prado)_2.jpg",
+        "width": 2337,
+        "height": 2934,
+        "sha256": "9f7db199c5a83321fe20b51f9b8a99fe01e9aebea2dc721da259a341899ccea2",
+        "inliers": 241
+      }
+    ]
+  },
+  {
+    "no": 2,
+    "slug": "giorgione-sleeping-venus-gpt6.3a",
+    "title": "沉睡的维纳斯",
+    "artist": "乔尔乔内",
+    "year": "约1510",
+    "ref": "266cb91a.jpeg",
+    "environment": "meadow",
+    "motif": "cushion",
+    "cast": [
+      "Vsleep.50"
+    ],
+    "sources": [
+      {
+        "path": "originals/02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Giorgione_-_Sleeping_Venus_-_Google_Art_Project_2.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/86/Giorgione_-_Sleeping_Venus_-_Google_Art_Project_2.jpg",
+        "width": 6128,
+        "height": 3776,
+        "sha256": "1ca4dfb6a3b57296b7fffeb6a074609de2f6f910aecf86f27ff895cd756ce570",
+        "inliers": 311
+      }
+    ]
+  },
+  {
+    "no": 3,
+    "slug": "regnault-three-graces-gpt6.3a",
+    "title": "美惠三美神",
+    "artist": "巴龙·让·巴蒂斯特·勒尼奥",
+    "year": "1793",
+    "ref": "05dc7447.jpeg",
+    "environment": "hall",
+    "motif": "garland",
+    "cast": [
+      "Vfold.31.15",
+      "Vopen.50.172",
+      "Vfold.69.-37"
+    ],
+    "sources": [
+      {
+        "path": "originals/03.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Regnault_-_Les_trois_Gr%C3%A2ces_01.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Regnault_-_Les_trois_Gr%C3%A2ces_01.jpg",
+        "width": 3173,
+        "height": 4037,
+        "sha256": "1f63e0f0a54250d85b38c3cc297781ec3d160c40f7358ae88ca1529621ff8074",
+        "inliers": 84
+      }
+    ]
+  },
+  {
+    "no": 4,
+    "slug": "piombo-death-of-adonis-gpt6.3a",
+    "title": "美少年阿多尼斯之死",
+    "artist": "塞巴斯蒂亚诺·德尔·皮翁博",
+    "year": "约1512",
+    "ref": "8c36bb8e.jpeg",
+    "environment": "grove",
+    "motif": "lyre",
+    "cast": [
+      "Mrest.17",
+      "Vsit.36.48",
+      "Vbend.48.-72",
+      "Vfold.62.-15",
+      "Vreach.73.17",
+      "Vsit.84.162",
+      "Mstand.94.-50"
+    ],
+    "sources": [
+      {
+        "path": "originals/04.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sebastiano_del_Piombo_-_Morte_di_Adone_-_Google_Art_Project.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Sebastiano_del_Piombo_-_Morte_di_Adone_-_Google_Art_Project.jpg",
+        "width": 10488,
+        "height": 6864,
+        "sha256": "5b393fa9dbb5b1252ff57307a14361c98607d024c555a5779a011f9a3a10b55c",
+        "inliers": 370
+      }
+    ]
+  },
+  {
+    "no": 5,
+    "slug": "ingres-grande-odalisque-gpt6.3a",
+    "title": "大宫女",
+    "artist": "安格尔",
+    "year": "1814",
+    "ref": "d8f6d671.jpeg",
+    "environment": "silk",
+    "motif": "fan",
+    "cast": [
+      "Vrest.50.153"
+    ],
+    "sources": [
+      {
+        "path": "originals/05.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/d/df/La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg",
+        "width": 9311,
+        "height": 5196,
+        "sha256": "ba8a1ada08cd952ab1b934cb4ac000fa75056674238ec0012de2ac02eda295f6",
+        "inliers": 294
+      }
+    ]
+  },
+  {
+    "no": 6,
+    "slug": "cranach-spring-nymph-gpt6.3a",
+    "title": "躺卧的泉源仙女",
+    "artist": "老卢卡斯·克拉纳赫",
+    "year": "1518",
+    "ref": "ad1234e5.jpeg",
+    "environment": "grove",
+    "motif": "spring",
+    "cast": [
+      "Vsleep.51"
+    ],
+    "sources": [
+      {
+        "path": "originals/06.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_%28I%29_-_Liegende-Quellnymphe-1518.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Lucas_Cranach_(I)_-_Liegende-Quellnymphe-1518.jpg",
+        "width": 4524,
+        "height": 2872,
+        "sha256": "41101277274240668b30aa40209240bf78cc10a5cbbab446f4ba98692b2b217d",
+        "inliers": 241
+      }
+    ]
+  },
+  {
+    "no": 7,
+    "slug": "lotto-venus-and-cupid-gpt6.3a",
+    "title": "维纳斯和丘比特",
+    "artist": "洛伦佐·洛托",
+    "year": "约1520年代",
+    "ref": "3f4e62ba.jpeg",
+    "environment": "silk",
+    "motif": "wreath",
+    "cast": [
+      "Vrest.54"
+    ],
+    "sources": [
+      {
+        "path": "originals/07.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lorenzo_Lotto_-_Venus_and_Cupid_%28c._1520%27s%29.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/5/57/Lorenzo_Lotto_-_Venus_and_Cupid_(c._1520's).jpg",
+        "width": 3803,
+        "height": 3169,
+        "sha256": "ae4783debfb8f092d0be70659a6d3cc0e6501c702f6b4cb06a64d98aafd46877",
+        "inliers": 292
+      }
+    ]
+  },
+  {
+    "no": 8,
+    "slug": "ingres-valpincon-bather-gpt6.3a",
+    "title": "瓦尔松的浴女",
+    "artist": "安格尔",
+    "year": "1808",
+    "ref": "9e37a2cc.jpeg",
+    "environment": "bath",
+    "motif": "towel",
+    "cast": [
+      "Vsit.52.157"
+    ],
+    "sources": [
+      {
+        "path": "originals/08.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_Ingres_-_La_Baigneuse_Valpin%C3%A7on.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/4/44/Jean-Auguste-Dominique_Ingres_-_La_Baigneuse_Valpin%C3%A7on.jpg",
+        "width": 2890,
+        "height": 4312,
+        "sha256": "fdbd815e3fad8fd2d01fc180e1040a860f3a4d541732df984d705fa836afdb5b",
+        "inliers": 222
+      }
+    ]
+  },
+  {
+    "no": 9,
+    "slug": "henner-susanna-gpt6.3a",
+    "title": "浴中的苏珊娜",
+    "artist": "让·雅克·埃内",
+    "year": "1865",
+    "ref": "6939ba05.jpeg",
+    "environment": "garden",
+    "motif": "jar",
+    "cast": [
+      "Vbend.53.86"
+    ],
+    "sources": [
+      {
+        "path": "originals/09.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Chaste_Susannah_%28Jean-Jacques_Henner%29_%28Mus%C3%A9e_d%27Orsay%29-WUS-07549.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_Chaste_Susannah_(Jean-Jacques_Henner)_(Mus%C3%A9e_d'Orsay)-WUS-07549.jpg",
+        "width": 3338,
+        "height": 4340,
+        "sha256": "c587fda4df44419ff6c0441b0c70480a86ab07888c38aa599f3044fdd750bd86",
+        "inliers": 96
+      }
+    ]
+  },
+  {
+    "no": 10,
+    "slug": "botticelli-birth-of-venus-gpt6.3a",
+    "title": "维纳斯的诞生",
+    "artist": "波提切利",
+    "year": "约1485",
+    "ref": "ef626cb3.jpeg",
+    "environment": "sea",
+    "motif": "shell",
+    "cast": [
+      "Mfly.20.63",
+      "Vfly.29.65",
+      "Vfold.52.-12",
+      "Voffer.78.-74"
+    ],
+    "sources": [
+      {
+        "path": "originals/10.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:El_nacimiento_de_Venus%2C_por_Sandro_Botticelli.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/6/61/El_nacimiento_de_Venus,_por_Sandro_Botticelli.jpg",
+        "width": 2500,
+        "height": 1560,
+        "sha256": "e8461f97f9c7b822965000cdf72f2735de54a295812bffcbc84ed76aad853968",
+        "inliers": 220
+      }
+    ]
+  },
+  {
+    "no": 11,
+    "slug": "bouguereau-nymphaeum-gpt6.3a",
+    "title": "仙女",
+    "artist": "阿道夫·咸廉·布格罗",
+    "year": "1878",
+    "ref": "a0107ca3.jpeg",
+    "environment": "grove",
+    "motif": "lilies",
+    "cast": [
+      "Vhair.06",
+      "Vbend.15.90",
+      "Vsit.25.-50",
+      "Vdance.32.33",
+      "Vlift.42.55",
+      "Vrest.50",
+      "Vreach.63.-28",
+      "Vdance.75.17",
+      "Vopen.84.139",
+      "Vsit.94.-54",
+      "Vsit.53.-35",
+      "Vdance.66.47",
+      "Vlift.20.31"
+    ],
+    "sources": [
+      {
+        "path": "originals/11.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The-Nymphaeum_%281878%29_by_William-Adolphe_Bouguereau.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/f/f2/The-Nymphaeum_(1878)_by_William-Adolphe_Bouguereau.jpg",
+        "width": 1440,
+        "height": 1003,
+        "sha256": "28a5c67b853be3cb57e6ef85b3748345f7562769171ba5cf5d2ba1970ede8a3f",
+        "inliers": 337
+      }
+    ]
+  },
+  {
+    "no": 12,
+    "slug": "ingres-source-gpt6.3a",
+    "title": "泉",
+    "artist": "安格尔",
+    "year": "1856",
+    "ref": "357915da.jpeg",
+    "environment": "grove",
+    "motif": "urn",
+    "cast": [
+      "Vjar.50.-8"
+    ],
+    "sources": [
+      {
+        "path": "originals/12.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jean_Auguste_Dominique_Ingres_-_The_Spring_-_Google_Art_Project_2.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/4/46/Jean_Auguste_Dominique_Ingres_-_The_Spring_-_Google_Art_Project_2.jpg",
+        "width": 3099,
+        "height": 6190,
+        "sha256": "8848e1adc2b92321cadc7a3fc65955a306a6cf7d4f15f01a5338ca5a075a405f",
+        "inliers": 287
+      }
+    ]
+  },
+  {
+    "no": 13,
+    "slug": "cranach-golden-age-gpt6.3a",
+    "title": "黄金时代",
+    "artist": "老卢卡斯·克拉纳赫",
+    "year": "约1530",
+    "ref": "d4c83313.jpeg",
+    "environment": "garden",
+    "motif": "spring",
+    "cast": [
+      "Vopen.06",
+      "Mopen.19.165",
+      "Vdance.31.22",
+      "Mreach.41.-55",
+      "Vrest.52",
+      "Vhair.65",
+      "Mstand.77",
+      "Vfold.88.-39",
+      "Msit.96"
+    ],
+    "sources": [
+      {
+        "path": "originals/13.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.e._-_The_Golden_Age_-_NG.M.00519_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/1/12/Lucas_Cranach_d.e._-_The_Golden_Age_-_NG.M.00519_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+        "width": 4000,
+        "height": 2933,
+        "sha256": "03d198d58778920c2060f027eb88c9204c4dda9da4288def6426919421a6272f",
+        "inliers": 436
+      }
+    ]
+  },
+  {
+    "no": 14,
+    "slug": "michelangelo-creation-of-adam-gpt6.3a",
+    "title": "创造亚当",
+    "artist": "米开朗琪罗",
+    "year": "约1511",
+    "ref": "e243fc9e.jpeg",
+    "environment": "cloud",
+    "motif": "creation",
+    "cast": [
+      "Mtouch.23",
+      "Mgod.75",
+      "Afloat.86",
+      "Afloat.64",
+      "Afloat.94",
+      "Afloat.58",
+      "Afloat.69",
+      "Afloat.81",
+      "Afloat.73",
+      "Afloat.91",
+      "Afloat.77",
+      "Afloat.62",
+      "Afloat.88",
+      "Afloat.52"
+    ],
+    "sources": [
+      {
+        "path": "originals/14.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Michelangelo_-_Creation_of_Adam_(cropped).jpg",
+        "width": 3524,
+        "height": 1599,
+        "sha256": "84de5f36ccae94dfa52275b30b4b3df00b740162be8e55be541ea171df6f095f",
+        "inliers": 385
+      }
+    ]
+  },
+  {
+    "no": 15,
+    "slug": "correggio-danae-gpt6.3a",
+    "title": "达娜厄",
+    "artist": "柯雷乔",
+    "year": "约1531",
+    "ref": "6ec960d3.jpeg",
+    "environment": "silk",
+    "motif": "coins",
+    "cast": [
+      "Moffer.23.53",
+      "Vrest.63",
+      "Asit.78",
+      "Asit.91"
+    ],
+    "sources": [
+      {
+        "path": "originals/15.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Correggio%2C_danae%2C_1530-31%2C_01.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Correggio,_danae,_1530-31,_01.jpg",
+        "width": 3522,
+        "height": 2994,
+        "sha256": "b95c6ae485a5cfbc6d9e69fcfddff705b5c31b4467b6e8c25eff7a1d3c2e9375",
+        "inliers": 144
+      }
+    ]
+  },
+  {
+    "no": 16,
+    "slug": "titian-pastoral-concert-gpt6.3a",
+    "title": "田园合奏",
+    "artist": "乔尔乔内和提香",
+    "year": "约1510",
+    "ref": "a7314133.jpeg",
+    "environment": "meadow",
+    "motif": "lyre",
+    "cast": [
+      "Vjar.14.134",
+      "Msit.42.32",
+      "Msit.61.-57",
+      "Vsit.78.171"
+    ],
+    "sources": [
+      {
+        "path": "originals/16.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Le_Concert_champ%C3%AAtre%2C_by_Titian%2C_from_C2RMF_retouchedFXD.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Le_Concert_champ%C3%AAtre,_by_Titian,_from_C2RMF_retouchedFXD.jpg",
+        "width": 6000,
+        "height": 4776,
+        "sha256": "e8db1309c2e207d4f3a8e16be330f994a032916db863547d2a72cff9cd91bee7",
+        "inliers": 429
+      }
+    ]
+  },
+  {
+    "no": 17,
+    "slug": "bouguereau-nymphs-and-satyr-gpt6.3a",
+    "title": "森林之神与仙女们",
+    "artist": "布格罗",
+    "year": "1873",
+    "ref": "b26a3e1f.jpeg",
+    "environment": "grove",
+    "motif": "ivy",
+    "cast": [
+      "Vlift.15.46",
+      "Mbend.38.28",
+      "Voffer.52.-49",
+      "Vdance.67.160",
+      "Vopen.86.-36"
+    ],
+    "sources": [
+      {
+        "path": "originals/17.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_%281825-1905%29_-_Nymphs_and_Satyr_%281873%29_HQ.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/8d/William-Adolphe_Bouguereau_(1825-1905)_-_Nymphs_and_Satyr_(1873)_HQ.jpg",
+        "width": 2266,
+        "height": 3285,
+        "sha256": "924baa88013219a591dd44fc16e1b29c6317f0ff857945cfd7bb55270dd443c3",
+        "inliers": 454
+      }
+    ]
+  },
+  {
+    "no": 18,
+    "slug": "godward-at-the-thermae-gpt6.3a",
+    "title": "罗马妇女",
+    "artist": "约翰·威廉·戈德沃德",
+    "year": "1909",
+    "ref": "11f6b598.jpeg",
+    "environment": "bath",
+    "motif": "towel",
+    "cast": [
+      "Vfold.50.20"
+    ],
+    "sources": [
+      {
+        "path": "originals/18.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Godward-At_the_Thermae-1909.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Godward-At_the_Thermae-1909.jpg",
+        "width": 1346,
+        "height": 2743,
+        "sha256": "d607d6281acd50587d6d3d86ca491a87173c592bd30d1db31bd036d7b70dc619",
+        "inliers": 677
+      }
+    ]
+  },
+  {
+    "no": 19,
+    "slug": "rubens-daughters-of-leucippus-gpt6.3a",
+    "title": "抢夺留希波斯的女儿们",
+    "artist": "彼得·保罗·鲁本斯",
+    "year": "约1617",
+    "ref": "a53cb302.jpeg",
+    "environment": "meadow",
+    "motif": "horse",
+    "cast": [
+      "Mlift.22.45",
+      "Vdance.44.-15",
+      "Vbend.58.-55",
+      "Mbend.78.-46",
+      "Afloat.09",
+      "Afloat.92"
+    ],
+    "sources": [
+      {
+        "path": "originals/19.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_%26_Jan_Wildens_-_De_ontvoering_van_de_Dochters_van_Leucippus.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Peter_Paul_Rubens_&_Jan_Wildens_-_De_ontvoering_van_de_Dochters_van_Leucippus.jpg",
+        "width": 1855,
+        "height": 1995,
+        "sha256": "b35b9b4ab7fa9dedac21ea0abf61d6f6b5f9185d83e6cb03094754fa3f4c8749",
+        "inliers": 661
+      }
+    ]
+  },
+  {
+    "no": 20,
+    "slug": "ingres-turkish-bath-gpt6.3a",
+    "title": "土耳其浴室",
+    "artist": "安格尔",
+    "year": "1862",
+    "ref": "50e94591.jpeg",
+    "environment": "bath",
+    "motif": "lyre",
+    "cast": [
+      "Vrest.17",
+      "Vhair.26",
+      "Vsit.38.155",
+      "Voffer.58.41",
+      "Vdance.72",
+      "Vsit.88.-57",
+      "Vstand.11",
+      "Vreach.48",
+      "Vfold.64",
+      "Vsit.95",
+      "Vlift.44",
+      "Vsit.59.132",
+      "Vhair.77",
+      "Vstand.32",
+      "Voffer.20",
+      "Vreach.52.140",
+      "Vfold.85",
+      "Vbend.26",
+      "Vopen.67",
+      "Vhair.39",
+      "Vsit.72",
+      "Vstand.80",
+      "Vfold.14",
+      "Voffer.93"
+    ],
+    "sources": [
+      {
+        "path": "originals/20.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Le_Bain_Turc%2C_by_Jean_Auguste_Dominique_Ingres%2C_from_C2RMFFXD.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Le_Bain_Turc,_by_Jean_Auguste_Dominique_Ingres,_from_C2RMFFXD.jpg",
+        "width": 5000,
+        "height": 4978,
+        "sha256": "5cd732a6d718d1647e38b7d0d186e34bf4faee5d34bc26d5ee2156524e0a7161",
+        "inliers": 394
+      }
+    ]
+  },
+  {
+    "no": 21,
+    "slug": "winterhalter-florinda-gpt6.3a",
+    "title": "芙林达",
+    "artist": "弗朗斯·克萨韦尔·温特哈尔特",
+    "year": "1852",
+    "ref": "14da0ba5.jpeg",
+    "environment": "garden",
+    "motif": "garland",
+    "cast": [
+      "Vsit.09.27",
+      "Vrest.22",
+      "Vlift.29",
+      "Vfold.42",
+      "Vstand.54",
+      "Vopen.63",
+      "Vbend.72",
+      "Vsit.83.-54",
+      "Vsit.94.157",
+      "Vhair.38.112",
+      "Voffer.57.22"
+    ],
+    "sources": [
+      {
+        "path": "originals/21.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_%281805-73%29_-_Florinda_-_RCIN_404860_-_Royal_Collection.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Franz_Xaver_Winterhalter_(1805-73)_-_Florinda_-_RCIN_404860_-_Royal_Collection.jpg",
+        "width": 1500,
+        "height": 1097,
+        "sha256": "f115557fa2896ddd3edb0eb87c993077a09e5d9b7c868e72ff75e85f00690b76",
+        "inliers": 499
+      }
+    ]
+  },
+  {
+    "no": 22,
+    "slug": "baldung-music-and-prudence-gpt6.3a",
+    "title": "持乐谱和持镜子的女子",
+    "artist": "汉斯·巴尔东·格里恩",
+    "year": "1529",
+    "ref": "a10c644e.jpeg",
+    "environment": "hall",
+    "motif": "mirror",
+    "cast": [
+      "Vfruit.25.18",
+      "Vfruit.76.14"
+    ],
+    "sources": [
+      {
+        "path": "originals/22.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Baldung_-_Allegorische_Frauengestalt_mit_Liederbuch%2C_Viola_und_Katze.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/84/Baldung_-_Allegorische_Frauengestalt_mit_Liederbuch,_Viola_und_Katze.jpg",
+        "width": 1121,
+        "height": 2211,
+        "sha256": "437e1abd73103c44a274b7e11c0929c8b07152d6f3cf7d601a462ccf99acfbb8",
+        "inliers": 50
+      },
+      {
+        "path": "originals/22b.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:HANS-BALDUNG-GEN-GRIEN_ALLEGORISCHE-FRAUENGESTALT-MIT-SPIEGEL-SCHLANGE-HIRSCH-UND-HINDIN_CC-BY-SA_BSTGS_5376.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/1/11/HANS-BALDUNG-GEN-GRIEN_ALLEGORISCHE-FRAUENGESTALT-MIT-SPIEGEL-SCHLANGE-HIRSCH-UND-HINDIN_CC-BY-SA_BSTGS_5376.jpg",
+        "width": 1222,
+        "height": 3000,
+        "sha256": "8d987f3b04350075b8c3b938888e4dcd5fe625ce9a88259f8ea47fc837eb5f38",
+        "inliers": 12
+      }
+    ]
+  },
+  {
+    "no": 23,
+    "slug": "gerome-hookah-lighter-gpt6.3a",
+    "title": "吹水烟筒的风骚女人",
+    "artist": "让－莱昂·热罗姆",
+    "year": "1898",
+    "ref": "26a78144.jpeg",
+    "environment": "bath",
+    "motif": "hookah",
+    "cast": [
+      "Vsit.49.137",
+      "Vstand.17.40",
+      "Vjar.79.-61",
+      "Vsit.92"
+    ],
+    "sources": [
+      {
+        "path": "originals/23.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Hookah_Lighter.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/0/09/The_Hookah_Lighter.jpg",
+        "width": 1809,
+        "height": 1513,
+        "sha256": "a3935ea33e44bc15349c50b54a35c709473a5e5496335de2ac196d508f4464b7",
+        "inliers": 380
+      }
+    ]
+  },
+  {
+    "no": 24,
+    "slug": "lefebvre-truth-gpt6.3a",
+    "title": "真理女神",
+    "artist": "朱尔斯·勒菲弗尔",
+    "year": "1870",
+    "ref": "451e2405.jpeg",
+    "environment": "hall",
+    "motif": "light",
+    "cast": [
+      "Vtruth.50"
+    ],
+    "sources": [
+      {
+        "path": "originals/24.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:La_V%C3%A9rit%C3%A9%2C_par_Jules_Joseph_Lefebvre.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/1/17/La_V%C3%A9rit%C3%A9,_par_Jules_Joseph_Lefebvre.jpg",
+        "width": 1029,
+        "height": 2501,
+        "sha256": "162738ac7e45956611f9631b2b97126c2cfc955a64b267a4727185c2d8567822",
+        "inliers": 250
+      }
+    ]
+  },
+  {
+    "no": 25,
+    "slug": "gerard-psyche-and-cupid-gpt6.3a",
+    "title": "普赛克第一次接受爱神之吻",
+    "artist": "弗朗索瓦·热拉尔",
+    "year": "1798",
+    "ref": "258f0b09.jpeg",
+    "environment": "meadow",
+    "motif": "butterfly",
+    "cast": [
+      "Vsit.39.23",
+      "Moffer.65.-63"
+    ],
+    "sources": [
+      {
+        "path": "originals/25.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Psych%C3%A9_et_l%27Amour_-_Fran%C3%A7ois_G%C3%A9rard_-_Mus%C3%A9e_du_Louvre_Peintures_INV_4739_%3B_L_3778.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Psych%C3%A9_et_l'Amour_-_Fran%C3%A7ois_G%C3%A9rard_-_Mus%C3%A9e_du_Louvre_Peintures_INV_4739_;_L_3778.jpg",
+        "width": 7282,
+        "height": 10251,
+        "sha256": "3a448a4ab7796822f023f57a6fbb3b980d064b891a8b0085acd823a281052c94",
+        "inliers": 370
+      }
+    ]
+  },
+  {
+    "no": 26,
+    "slug": "boucher-diana-resting-gpt6.3a",
+    "title": "戴安娜的休息",
+    "artist": "弗朗索瓦·布歇",
+    "year": "1742",
+    "ref": "b54945a9.jpeg",
+    "environment": "grove",
+    "motif": "bow",
+    "cast": [
+      "Vsit.26.59",
+      "Vrest.66"
+    ],
+    "sources": [
+      {
+        "path": "originals/26.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Diane_sortant_du_bain_-_Fran%C3%A7ois_Boucher_-_Mus%C3%A9e_du_Louvre_Peintures_NV_2712_%3B_MN_66.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/1/15/Diane_sortant_du_bain_-_Fran%C3%A7ois_Boucher_-_Mus%C3%A9e_du_Louvre_Peintures_NV_2712_;_MN_66.jpg",
+        "width": 10757,
+        "height": 8149,
+        "sha256": "b9e55ceab177b205dc84048eed998ea28f1605ed8f31e9accde4d21692b48c16",
+        "inliers": 336
+      }
+    ]
+  },
+  {
+    "no": 27,
+    "slug": "birth-of-venus-gpt6.3a",
+    "title": "维纳斯的诞生",
+    "artist": "阿道夫·威廉·布格罗",
+    "year": "1879",
+    "ref": "9afb99c0.jpeg",
+    "environment": "sea",
+    "motif": "shell",
+    "cast": [
+      "original"
+    ],
+    "sources": [
+      {
+        "path": "../scenes/birth-of-venus-gpt6.3a/Bouguereau-1879.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_%281825-1905%29_-_The_Birth_of_Venus_%281879%29.jpg",
+        "download": "",
+        "width": 4014,
+        "height": 5670,
+        "sha256": "91dc38f13bbede9a5f2d470e160af2a7ebadcc64480aa26c6ced12ea8acdbd82",
+        "inliers": 404
+      }
+    ]
+  },
+  {
+    "no": 28,
+    "slug": "gerome-great-bath-of-bursa-gpt6.3a",
+    "title": "乡下的豪华游泳池",
+    "artist": "让－莱昂·热罗姆",
+    "year": "1885",
+    "ref": "b3ceef53.jpeg",
+    "environment": "bath",
+    "motif": "arches",
+    "cast": [
+      "Vfold.08",
+      "Vstand.18",
+      "Vbend.33",
+      "Vreach.47",
+      "Vhair.58",
+      "Vsit.68",
+      "Mstand.78",
+      "Vstand.89",
+      "Voffer.97",
+      "Vstand.12.51",
+      "Vhair.52.154",
+      "Vfold.85",
+      "Vsit.28"
+    ],
+    "sources": [
+      {
+        "path": "originals/28.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:La_grande_piscine_de_brousse.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/5/5a/La_grande_piscine_de_brousse.jpg",
+        "width": 1197,
+        "height": 829,
+        "sha256": "78bceee39d45829a1d0d43ac42b9c695bab6005ef65d7901aadb64753fb6f347",
+        "inliers": 436
+      }
+    ]
+  },
+  {
+    "no": 29,
+    "slug": "gerome-roman-slave-market-gpt6.3a",
+    "title": "拍卖奴隶",
+    "artist": "让-莱昂·热罗姆",
+    "year": "1884",
+    "ref": "da9e7012.jpeg",
+    "environment": "forum",
+    "motif": "steps",
+    "cast": [
+      "Mopen.29.40",
+      "Vhair.54.-7",
+      "Msit.80.-25",
+      "Vstand.11",
+      "Mstand.92",
+      "Msit.04",
+      "Mreach.18",
+      "Mstand.38",
+      "Mstand.68",
+      "Msit.92",
+      "Mstand.25",
+      "Mstand.82",
+      "Msit.48"
+    ],
+    "sources": [
+      {
+        "path": "originals/29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Slave_Market_in_Rome_-_WGA8652.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Slave_Market_in_Rome_-_WGA8652.jpg",
+        "width": 2739,
+        "height": 3435,
+        "sha256": "2159777f17c41a27d5b144b6bcb38ad2f8e86a92b778f3bf9671f276ac5eec59",
+        "inliers": 415
+      }
+    ]
+  },
+  {
+    "no": 30,
+    "slug": "markov-fortune-and-beggar-gpt6.3a",
+    "title": "命运女神与乞丐",
+    "artist": "A.J.马尔科夫",
+    "year": "1836",
+    "ref": "45992547.jpeg",
+    "environment": "forum",
+    "motif": "coins",
+    "cast": [
+      "Msit.32.59",
+      "Vlift.68.-31"
+    ],
+    "sources": [
+      {
+        "path": "originals/30.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Markov_Alexey_001.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Markov_Alexey_001.jpg",
+        "width": 897,
+        "height": 1200,
+        "sha256": "fe8d0f5f72aaa0192fcfeae1609a0862680f8b379d6e557b0c6711b8daefa693",
+        "inliers": 448
+      }
+    ]
+  },
+  {
+    "no": 31,
+    "slug": "david-sappho-and-phaon-gpt6.3a",
+    "title": "萨福和帕沃",
+    "artist": "大卫",
+    "year": "1809",
+    "ref": "9d0799fa.jpeg",
+    "environment": "hall",
+    "motif": "lyre",
+    "cast": [
+      "Astand.13.32",
+      "Vsit.47.63",
+      "Mreach.73.-44"
+    ],
+    "sources": [
+      {
+        "path": "originals/31.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Sappho-and-phaon.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Sappho-and-phaon.jpg",
+        "width": 1476,
+        "height": 1280,
+        "sha256": "f4aae22fb931d954b7699a58fdc69b06ece2cb1551ddbfa2bdd5be337da81ba1",
+        "inliers": 348
+      }
+    ]
+  },
+  {
+    "no": 32,
+    "slug": "ingres-odalisque-with-slave-gpt6.3a",
+    "title": "土尔其宫女与女奴",
+    "artist": "安格尔",
+    "year": "约1840",
+    "ref": "760013e0.jpeg",
+    "environment": "silk",
+    "motif": "lyre",
+    "cast": [
+      "Vsit.20.37",
+      "Vrest.62",
+      "Mstand.88.-36"
+    ],
+    "sources": [
+      {
+        "path": "originals/32.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Ingres_Odalisque_esclave_Fogg_Art.jpeg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Ingres_Odalisque_esclave_Fogg_Art.jpeg",
+        "width": 2400,
+        "height": 1734,
+        "sha256": "49c8ff584d1abc92414e3254d58508021feabb63c8ee208e46be161a95b3c518",
+        "inliers": 448
+      }
+    ]
+  },
+  {
+    "no": 33,
+    "slug": "poussin-triumph-of-neptune-gpt6.3a",
+    "title": "海神的凯旋",
+    "artist": "普桑",
+    "year": "约1635",
+    "ref": "93fd6149.jpeg",
+    "environment": "sea",
+    "motif": "trident",
+    "cast": [
+      "Mreach.08",
+      "Vopen.24",
+      "Vstand.46",
+      "Mtruth.61",
+      "Vdance.78",
+      "Mreach.91",
+      "Afloat.38",
+      "Afloat.72"
+    ],
+    "sources": [
+      {
+        "path": "originals/33.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Nicolas_Poussin%2C_French_-_The_Birth_of_Venus_-_Google_Art_Project.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/3/38/Nicolas_Poussin,_French_-_The_Birth_of_Venus_-_Google_Art_Project.jpg",
+        "width": 5409,
+        "height": 4200,
+        "sha256": "77d253e0ba205d89a45c607d8f6ad92d8157f0dd8687e744acbcdbec73d69c25",
+        "inliers": 572
+      }
+    ]
+  },
+  {
+    "no": 34,
+    "slug": "titian-venus-with-a-mirror-gpt6.3a",
+    "title": "镜前维纳斯与两个小天使",
+    "artist": "提香",
+    "year": "约1555",
+    "ref": "e865a3c5.jpeg",
+    "environment": "silk",
+    "motif": "mirror",
+    "cast": [
+      "Vfold.39.24",
+      "Aoffer.74.-61",
+      "Afloat.88"
+    ],
+    "sources": [
+      {
+        "path": "originals/34.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Titian_-_Venus_with_a_Mirror_-_Google_Art_Project.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/6/64/Titian_-_Venus_with_a_Mirror_-_Google_Art_Project.jpg",
+        "width": 13246,
+        "height": 15890,
+        "sha256": "9e44ae32136bf8e74718ab30a015fa4866c6d2362638983b288a3a9d6cb01206",
+        "inliers": 223
+      }
+    ]
+  },
+  {
+    "no": 35,
+    "slug": "boucher-diana-bathing-gpt6.3a",
+    "title": "狄安娜出浴",
+    "artist": "布歇",
+    "year": "1742",
+    "ref": "ca282133.jpeg",
+    "environment": "grove",
+    "motif": "bow",
+    "cast": [
+      "Vsit.26.59",
+      "Vrest.66"
+    ],
+    "sources": [
+      {
+        "path": "originals/35.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Boucher_Diane_sortant_du_bain_Louvre_2712.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/6/67/Boucher_Diane_sortant_du_bain_Louvre_2712.jpg",
+        "width": 2168,
+        "height": 1758,
+        "sha256": "a0f75f6d90ba60dc4ca72a76389b7d8e13e2c436271ac31e06b3c83918daf19f",
+        "inliers": 471
+      }
+    ]
+  },
+  {
+    "no": 36,
+    "slug": "fontainebleau-diana-gpt6.3a",
+    "title": "狩猎女神黛安娜",
+    "artist": "方德来宾画派作",
+    "year": "约1550",
+    "ref": "68c74322.jpeg",
+    "environment": "grove",
+    "motif": "bow",
+    "cast": [
+      "Vwalk.50.148"
+    ],
+    "sources": [
+      {
+        "path": "originals/36.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Diana%2C_School_of_Fontainbleau%2C_Louvre.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Diana,_School_of_Fontainbleau,_Louvre.jpg",
+        "width": 2624,
+        "height": 3568,
+        "sha256": "b6e2abd4955c5e2b29f73e1d954069374832fca473616b5b8213ca8e8baf6112",
+        "inliers": 225
+      }
+    ]
+  },
+  {
+    "no": 37,
+    "slug": "delacroix-liberty-gpt6.3a",
+    "title": "自由领导人民",
+    "artist": "德拉克洛瓦",
+    "year": "1830",
+    "ref": "25e937e2.jpeg",
+    "environment": "city",
+    "motif": "flag",
+    "cast": [
+      "Mrest.19",
+      "Mtruth.23",
+      "Mwalk.34",
+      "Vtruth.54",
+      "Mlift.76",
+      "Mrest.81",
+      "Mreach.92",
+      "Mstand.12",
+      "Mwalk.46",
+      "Mreach.62",
+      "Mlift.83",
+      "Mwalk.21"
+    ],
+    "sources": [
+      {
+        "path": "originals/37.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/0/02/La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+        "width": 10128,
+        "height": 8103,
+        "sha256": "441e83d33cb815e10021c1d05a89205654163689f8d21d746a6a400f31a2eea8",
+        "inliers": 475
+      }
+    ]
+  },
+  {
+    "no": 38,
+    "slug": "mantegna-parnassus-gpt6.3a",
+    "title": "巴那斯山",
+    "artist": "安德烈亚·曼泰尼亚",
+    "year": "约1497",
+    "ref": "f70be14e.jpeg",
+    "environment": "meadow",
+    "motif": "lyre",
+    "cast": [
+      "Msit.05",
+      "Vdance.14",
+      "Vopen.23",
+      "Vdance.32",
+      "Vreach.41",
+      "Vopen.50",
+      "Vdance.59",
+      "Vopen.68",
+      "Vdance.77",
+      "Vreach.86",
+      "Mstand.95",
+      "Mstand.44",
+      "Vfold.56"
+    ],
+    "sources": [
+      {
+        "path": "originals/38.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:La_Parnasse%2C_by_Andrea_Mantegna%2C_from_C2RMF.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/89/La_Parnasse,_by_Andrea_Mantegna,_from_C2RMF.jpg",
+        "width": 15772,
+        "height": 13112,
+        "sha256": "a49b81ec9dd27f749920bf75538c978c39a455a11f43a2df01a486ce4a3823bf",
+        "inliers": 360
+      }
+    ]
+  },
+  {
+    "no": 39,
+    "slug": "rubens-education-of-marie-gpt6.3a",
+    "title": "玛利亚·美狄奇的教育",
+    "artist": "鲁本斯",
+    "year": "约1622",
+    "ref": "24b31083.jpeg",
+    "environment": "hall",
+    "motif": "books",
+    "cast": [
+      "Moffer.18",
+      "Vsit.30",
+      "Vreach.46",
+      "Vopen.62",
+      "Vfold.74",
+      "Vreach.88",
+      "Afloat.36",
+      "Afloat.47",
+      "Afloat.60"
+    ],
+    "sources": [
+      {
+        "path": "originals/39.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Education_of_Marie_de%27_Medici.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/5/58/Peter_Paul_Rubens_-_The_Education_of_Marie_de'_Medici.jpg",
+        "width": 1349,
+        "height": 1812,
+        "sha256": "124127f3d040e204ce7fcfe01524e80eab67984bd8fafe0c0cb530db39cdb9b7",
+        "inliers": 322
+      }
+    ]
+  },
+  {
+    "no": 40,
+    "slug": "hayez-ruth-gpt6.3a",
+    "title": "路得",
+    "artist": "海兹",
+    "year": "约1853",
+    "ref": "113223a9.jpeg",
+    "environment": "meadow",
+    "motif": "wheat",
+    "cast": [
+      "Vbend.50.-29"
+    ],
+    "sources": [
+      {
+        "path": "originals/40.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Francesco_Hayez_-_Ruth.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Francesco_Hayez_-_Ruth.jpg",
+        "width": 1920,
+        "height": 2702,
+        "sha256": "d98d58b0c256a039634214270fcab83dfd57a14769307996f76c62e2587a398e",
+        "inliers": 162
+      }
+    ]
+  },
+  {
+    "no": 41,
+    "slug": "manet-luncheon-gpt6.3a",
+    "title": "草地上的午餐",
+    "artist": "爱德华·马奈",
+    "year": "1863",
+    "ref": "08b47a4b.jpeg",
+    "environment": "grove",
+    "motif": "basket",
+    "cast": [
+      "Vsit.24.61",
+      "Msit.51.-20",
+      "Msit.79.-61",
+      "Vbend.57"
+    ],
+    "sources": [
+      {
+        "path": "originals/41.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/9/90/Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg",
+        "width": 5649,
+        "height": 4389,
+        "sha256": "1720617b6f8f45b906a6c964e8177cebd1356aa3acce1b0b10e856c27d5f22b3",
+        "inliers": 297
+      }
+    ]
+  },
+  {
+    "no": 42,
+    "slug": "vien-greek-bath-gpt6.3a",
+    "title": "沐浴的希腊贵妇人",
+    "artist": "维安",
+    "year": "1767",
+    "ref": "98b73cd3.jpeg",
+    "environment": "bath",
+    "motif": "jar",
+    "cast": [
+      "Vsit.30.58",
+      "Vfold.64.-32"
+    ],
+    "sources": [
+      {
+        "path": "originals/42.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Joseph-Marie_Vien_-_Greek_Woman_at_the_Bath.JPG",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/0/05/Joseph-Marie_Vien_-_Greek_Woman_at_the_Bath.JPG",
+        "width": 6818,
+        "height": 9236,
+        "sha256": "969f9e4da61aef9f62fb97402cf905610ce4709d0b1e1194bd8e7d7b12e1f0fd",
+        "inliers": 91
+      }
+    ]
+  },
+  {
+    "no": 43,
+    "slug": "degas-combing-hair-gpt6.3a",
+    "title": "梳头女子",
+    "artist": "德加",
+    "year": "约1886",
+    "ref": "35f4e36c.jpeg",
+    "environment": "silk",
+    "motif": "towel",
+    "cast": [
+      "VseatedHair.50.175"
+    ],
+    "sources": [
+      {
+        "path": "originals/43.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Edage_Degas_-_Woman_Combing_her_Hair_-_Hermitage_%D0%9E%D0%A0-42154.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Edage_Degas_-_Woman_Combing_her_Hair_-_Hermitage_%D0%9E%D0%A0-42154.jpg",
+        "width": 1874,
+        "height": 1920,
+        "sha256": "b8f421036295ab221ca6338f8a63f73279cc66b68c3cee1e69e8f4dd1a8a341a",
+        "inliers": 326
+      }
+    ]
+  },
+  {
+    "no": 44,
+    "slug": "titian-bacchanal-gpt6.3a",
+    "title": "酒神祭",
+    "artist": "提香",
+    "year": "约1524",
+    "ref": "a6d12b61.jpeg",
+    "environment": "meadow",
+    "motif": "wine",
+    "cast": [
+      "Msit.08",
+      "Vrest.26",
+      "Vsit.34",
+      "Vdance.46",
+      "Mlift.55",
+      "Vdance.65",
+      "Mopen.74",
+      "Vrest.82",
+      "Mreach.92",
+      "Mwalk.12",
+      "Vopen.32",
+      "Mlift.44",
+      "Vstand.57",
+      "Mtruth.68",
+      "Msit.90"
+    ],
+    "sources": [
+      {
+        "path": "originals/44.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Bacanal_de_los_andrios.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Bacanal_de_los_andrios.jpg",
+        "width": 2611,
+        "height": 2362,
+        "sha256": "5e26407d8acbf650d6c7ab30ff95a7565dd5c04331efc234f3924a6b9122a83d",
+        "inliers": 298
+      }
+    ]
+  },
+  {
+    "no": 45,
+    "slug": "titian-venus-of-urbino-gpt6.3a",
+    "title": "乌尔比诺的维纳斯",
+    "artist": "提香",
+    "year": "1538",
+    "ref": "3dc91196.jpeg",
+    "environment": "silk",
+    "motif": "roses",
+    "cast": [
+      "Vrest.43",
+      "Vbend.78.170",
+      "Vstand.91.-54"
+    ],
+    "sources": [
+      {
+        "path": "originals/45.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg",
+        "width": 3000,
+        "height": 2110,
+        "sha256": "a84bdbabbb83162b1daf7322831b8dc0f40b2b9806afccd1f1526a860cd1bd46",
+        "inliers": 428
+      }
+    ]
+  },
+  {
+    "no": 46,
+    "slug": "correggio-school-of-love-gpt6.3a",
+    "title": "爱神丘比特的教育",
+    "artist": "科雷乔",
+    "year": "约1528",
+    "ref": "88abeea4.jpeg",
+    "environment": "grove",
+    "motif": "books",
+    "cast": [
+      "Vstand.24",
+      "Astand.51.143",
+      "Msit.77.-56"
+    ],
+    "sources": [
+      {
+        "path": "originals/46.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Correggio%2C_la_scuola_di_amore%2C_1525_ca.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Correggio,_la_scuola_di_amore,_1525_ca.jpg",
+        "width": 2868,
+        "height": 4200,
+        "sha256": "a177e506b177558829e45e1de4d253e93ee9227d88134e18e2949210296a4d05",
+        "inliers": 42
+      }
+    ]
+  },
+  {
+    "no": 47,
+    "slug": "perugino-apollo-and-daphnis-gpt6.3a",
+    "title": "阿波罗和玛息阿",
+    "artist": "佩鲁基诺",
+    "year": "约1490",
+    "ref": "cc5feec5.jpeg",
+    "environment": "meadow",
+    "motif": "flute",
+    "cast": [
+      "Msit.22.63",
+      "Mstand.72.-32"
+    ],
+    "sources": [
+      {
+        "path": "originals/47.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Apollon_et_Daphnis_-_Le_P%C3%A9rugin_-_Mus%C3%A9e_du_Louvre_Peintures_RF_370.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/85/Apollon_et_Daphnis_-_Le_P%C3%A9rugin_-_Mus%C3%A9e_du_Louvre_Peintures_RF_370.jpg",
+        "width": 6597,
+        "height": 9151,
+        "sha256": "aac2ac1837ed4448903ea63b00ef37c61273cee4396269f74744a96abc68435c",
+        "inliers": 323
+      }
+    ]
+  },
+  {
+    "no": 48,
+    "slug": "poynter-diadumene-gpt6.3a",
+    "title": "系头带",
+    "artist": "爱德华·约翰·波因特",
+    "year": "1884",
+    "ref": "72f3897f.jpeg",
+    "environment": "bath",
+    "motif": "towel",
+    "cast": [
+      "Vhair.53.7"
+    ],
+    "sources": [
+      {
+        "path": "originals/48.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Edward_John_Poynter_%281836-1919%29_-_Diadumen%C3%A8_-_77-1969_-_Royal_Albert_Memorial_Museum_%5E_Art_Gallery.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/6/64/Edward_John_Poynter_(1836-1919)_-_Diadumen%C3%A8_-_77-1969_-_Royal_Albert_Memorial_Museum_%5E_Art_Gallery.jpg",
+        "width": 1000,
+        "height": 1009,
+        "sha256": "77468100227286f60256941393abba8d0ed1a6c554f941859eda900e283ed48d",
+        "inliers": 543
+      }
+    ]
+  },
+  {
+    "no": 49,
+    "slug": "corot-bather-gpt6.3a",
+    "title": "梳妆的浴女",
+    "artist": "让·巴蒂斯特·卡米耶·科罗",
+    "year": "1859",
+    "ref": "a784bad7.jpeg",
+    "environment": "grove",
+    "motif": "ivy",
+    "cast": [
+      "Voffer.38.49",
+      "VseatedHair.62.-36"
+    ],
+    "sources": [
+      {
+        "path": "originals/49.jpg",
+        "page": "https://gallerix.org/storeroom/1208659226/N/1888718456/",
+        "download": "https://cdn.gallerix.asia/sr/C/1208659226/1888718456.jpg",
+        "width": 345,
+        "height": 700,
+        "sha256": "b3130febc88c91af28e1c518d9e77d1be6d22b84cff1b29021387fa346eeb856",
+        "inliers": 327
+      }
+    ]
+  },
+  {
+    "no": 50,
+    "slug": "chlebowski-slave-sale-gpt6.3a",
+    "title": "女奴的买卖",
+    "artist": "斯坦尼斯拉斯·冯·赫洛博斯基",
+    "year": "1879",
+    "ref": "400059ed.jpeg",
+    "environment": "city",
+    "motif": "arches",
+    "cast": [
+      "Mstand.13",
+      "Mreach.31",
+      "Mstand.53",
+      "Mfold.64",
+      "Vsit.78"
+    ],
+    "sources": [
+      {
+        "path": "originals/50.jpg",
+        "page": "https://culture.pl/ua/stattia/po-toy-bik-bosforu-zhinochi-obrazy-na-polotnakh-oriyentalista-stanislava-khlyebovskoho",
+        "download": "https://api.culture.pl/sites/default/files/2023-10/chlebowski-picture2.jpeg",
+        "width": 435,
+        "height": 576,
+        "sha256": "54189cf055441b9d095acf2ba820ac30aace5ec280bcbef517735fc7d9953e95",
+        "inliers": 340
+      }
+    ]
+  },
+  {
+    "no": 51,
+    "slug": "goya-maja-gpt6.3a",
+    "title": "裸体的玛哈",
+    "artist": "弗朗西斯科·德·戈雅－卢西恩特斯",
+    "year": "约1800",
+    "ref": "902025b6.jpeg",
+    "environment": "silk",
+    "motif": "cushion",
+    "cast": [
+      "Vmaja.50"
+    ],
+    "sources": [
+      {
+        "path": "originals/51.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Goya_Maja_naga2.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Goya_Maja_naga2.jpg",
+        "width": 4724,
+        "height": 2396,
+        "sha256": "70339c4243ac7d976c4b56eeb4f854b33cfb17bbb1eeadc35d626f5e8cb5d078",
+        "inliers": 217
+      }
+    ]
+  },
+  {
+    "no": 52,
+    "slug": "debat-ponsan-massage-gpt6.3a",
+    "title": "按摩",
+    "artist": "爱德华·德巴－蓬桑",
+    "year": "1883",
+    "ref": "358d3643.jpeg",
+    "environment": "bath",
+    "motif": "spring",
+    "cast": [
+      "Vrest.46",
+      "Vbend.75.-54"
+    ],
+    "sources": [
+      {
+        "path": "originals/52.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Augustins_-_Le_Massage._Sc%C3%A8ne_de_hammam_-_Edouard_Debat-Ponsan_1883.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/81/Augustins_-_Le_Massage._Sc%C3%A8ne_de_hammam_-_Edouard_Debat-Ponsan_1883.jpg",
+        "width": 6244,
+        "height": 3776,
+        "sha256": "49e06aafb9a1e31dafa5e6710e9e6116c399d70b54e5d5185c35c1c9311a91dc",
+        "inliers": 220
+      }
+    ]
+  },
+  {
+    "no": 53,
+    "slug": "gerome-seraglio-terrace-gpt6.3a",
+    "title": "后宫露台",
+    "artist": "让·莱昂·热罗姆",
+    "year": "19世纪",
+    "ref": "77742430.jpeg",
+    "environment": "bath",
+    "motif": "arches",
+    "cast": [
+      "Vsit.16",
+      "Vrest.32",
+      "Vsit.51",
+      "Vstand.68",
+      "Vhair.82",
+      "Vbend.95"
+    ],
+    "sources": [
+      {
+        "path": "originals/53.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The_Terrace_of_the_Seraglio%2C_Jean-L%C3%A9on_G%C3%A9r%C3%B4me.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/3/39/The_Terrace_of_the_Seraglio,_Jean-L%C3%A9on_G%C3%A9r%C3%B4me.jpg",
+        "width": 1260,
+        "height": 841,
+        "sha256": "282fa0c704eed0a0bd097c2285cda5c732c7a03eb33ff61f424b70637d5638d8",
+        "inliers": 436
+      }
+    ]
+  },
+  {
+    "no": 54,
+    "slug": "lecomte-white-slave-gpt6.3a",
+    "title": "白奴",
+    "artist": "让·勒扎特·迪·努伊",
+    "year": "1888",
+    "ref": "09f40b1d.jpeg",
+    "environment": "bath",
+    "motif": "jar",
+    "cast": [
+      "Vsit.41.107",
+      "Vbend.86"
+    ],
+    "sources": [
+      {
+        "path": "originals/54.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:The_White_Slave.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/af/The_White_Slave.jpg",
+        "width": 1154,
+        "height": 1476,
+        "sha256": "25c49e1276edf17e2d79f6f30e30e76dce724eadbe963d8abf97770751304cf6",
+        "inliers": 362
+      }
+    ]
+  },
+  {
+    "no": 55,
+    "slug": "rubens-earth-and-water-gpt6.3a",
+    "title": "土与水",
+    "artist": "彼得·保罗·鲁本斯",
+    "year": "约1618",
+    "ref": "963b639b.jpeg",
+    "environment": "sea",
+    "motif": "trident",
+    "cast": [
+      "Vfold.35.24",
+      "Msit.67.-58",
+      "Vfly.58",
+      "Afloat.27",
+      "Afloat.80"
+    ],
+    "sources": [
+      {
+        "path": "originals/55.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Rubens%2C_Pieter_Paul_-_The_Union_of_Earth_and_Water_%28Antwerp_and_the_Scheldt%29FXD.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/9/90/Rubens,_Pieter_Paul_-_The_Union_of_Earth_and_Water_(Antwerp_and_the_Scheldt)FXD.jpg",
+        "width": 6448,
+        "height": 8032,
+        "sha256": "b7f08adbccda6d5f914529bb7d6b2e20620b21ed4acceff735733e058886f55b",
+        "inliers": 434
+      }
+    ]
+  },
+  {
+    "no": 56,
+    "slug": "rubens-arrival-at-marseilles-gpt6.3a",
+    "title": "玛丽·德·美第奇抵达马赛",
+    "artist": "彼得·保罗·鲁本斯",
+    "year": "约1622",
+    "ref": "37eeae01.jpeg",
+    "environment": "sea",
+    "motif": "ship",
+    "cast": [
+      "Mstand.08",
+      "Vstand.28",
+      "Voffer.44",
+      "Mreach.61",
+      "Vstand.78",
+      "Mtruth.92",
+      "Vrest.21",
+      "Vdance.45",
+      "Vreach.68"
+    ],
+    "sources": [
+      {
+        "path": "originals/56.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:F4522_Louvre_Rubens_debarquement_de_la_reine_a_Marseille_rwk.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/f/f0/F4522_Louvre_Rubens_debarquement_de_la_reine_a_Marseille_rwk.jpg",
+        "width": 2620,
+        "height": 3300,
+        "sha256": "9fdece9d48d48fd23b588dbfc22633764363d54f36c39300a0574cb8984c292d",
+        "inliers": 379
+      }
+    ]
+  },
+  {
+    "no": 57,
+    "slug": "reni-fortune-gpt6.3a",
+    "title": "命运",
+    "artist": "圭多·雷尼",
+    "year": "约1623",
+    "ref": "a8c630a1.jpeg",
+    "environment": "cloud",
+    "motif": "globe",
+    "cast": [
+      "Vdance.43.26",
+      "Afloat.80.-57"
+    ],
+    "sources": [
+      {
+        "path": "originals/57.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:La_Fortuna_-_Accademia_Nazionale_di_San_Luca.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/82/La_Fortuna_-_Accademia_Nazionale_di_San_Luca.jpg",
+        "width": 2781,
+        "height": 3543,
+        "sha256": "35467aa4534afa24aae61b89bcb46d84df74e42685ecbe15472b85b4db9b6fd1",
+        "inliers": 275
+      }
+    ]
+  },
+  {
+    "no": 58,
+    "slug": "bronzino-allegory-gpt6.3a",
+    "title": "爱的寓意",
+    "artist": "阿尼奥洛·布龙齐诺",
+    "year": "约1545",
+    "ref": "8546efc7.jpeg",
+    "environment": "silk",
+    "motif": "masks",
+    "cast": [
+      "Vfruit.37",
+      "Mreach.83",
+      "Vfold.13"
+    ],
+    "sources": [
+      {
+        "path": "originals/58.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Angelo_Bronzino_-_Venus%2C_Cupid%2C_Folly_and_Time_-_National_Gallery%2C_London.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/8/83/Angelo_Bronzino_-_Venus,_Cupid,_Folly_and_Time_-_National_Gallery,_London.jpg",
+        "width": 3349,
+        "height": 4226,
+        "sha256": "4d52bcbd3e2441427aed1c33d523c9a58d200a3ce9c5f44efd8a65ca86283a2f",
+        "inliers": 334
+      }
+    ]
+  },
+  {
+    "no": 59,
+    "slug": "perugino-love-and-chastity-gpt6.3a",
+    "title": "爱与纯洁的战斗",
+    "artist": "佩鲁吉诺",
+    "year": "1505",
+    "ref": "c3f431fa.jpeg",
+    "environment": "meadow",
+    "motif": "bow",
+    "cast": [
+      "Vwalk.07",
+      "Mreach.19",
+      "Vdance.32",
+      "Voffer.46",
+      "Mopen.59",
+      "Vreach.72",
+      "Vwalk.86",
+      "Mstand.96",
+      "Afloat.50",
+      "Vdance.27",
+      "Mreach.42",
+      "Vopen.72",
+      "Mstand.90",
+      "Afloat.75",
+      "Afloat.21"
+    ],
+    "sources": [
+      {
+        "path": "originals/59.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Le_Combat_de_l%27Amour_et_de_la_Chastet%C3%A9_-_Le_P%C3%A9rugin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_722_%3B_MR_401.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Le_Combat_de_l'Amour_et_de_la_Chastet%C3%A9_-_Le_P%C3%A9rugin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_722_;_MR_401.jpg",
+        "width": 10056,
+        "height": 8120,
+        "sha256": "a79c301b230c72e8923560f38758b14c136e4fd5882c33926afb687ecb433348",
+        "inliers": 290
+      }
+    ]
+  },
+  {
+    "no": 60,
+    "slug": "watteau-toilette-gpt6.3a",
+    "title": "梳妆",
+    "artist": "让－安托万·华托",
+    "year": "约1716",
+    "ref": "8703e5e2.jpeg",
+    "environment": "silk",
+    "motif": "mirror",
+    "cast": [
+      "Vhair.40.47",
+      "Voffer.68.-42"
+    ],
+    "sources": [
+      {
+        "path": "originals/60.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Antoine_Watteau_059.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/4/46/Antoine_Watteau_059.jpg",
+        "width": 1593,
+        "height": 1921,
+        "sha256": "d856dd31572e1a7dd8f98cc0219de90573ea8bf29eed333689d388534cbe89fd",
+        "inliers": 397
+      }
+    ]
+  },
+  {
+    "no": 61,
+    "slug": "pater-bathing-party-gpt6.3a",
+    "title": "公园里的浴女",
+    "artist": "让－布蒂斯特·帕泰尔",
+    "year": "约1725",
+    "ref": "6cdb1943.jpeg",
+    "environment": "garden",
+    "motif": "spring",
+    "cast": [
+      "Vsit.11",
+      "Vstand.24",
+      "Voffer.38",
+      "Vbend.50",
+      "Vsit.63",
+      "Vrest.76",
+      "Vreach.88",
+      "Mstand.95",
+      "Vreach.16",
+      "Vstand.46",
+      "Vbend.71"
+    ],
+    "sources": [
+      {
+        "path": "originals/61.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Pater_%281695-1736%29_-_Bathing_Party_in_a_Park_-_P426_-_The_Wallace_Collection.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Jean-Baptiste_Pater_(1695-1736)_-_Bathing_Party_in_a_Park_-_P426_-_The_Wallace_Collection.jpg",
+        "width": 1584,
+        "height": 1200,
+        "sha256": "125795be579478ae2c71b70f2795d420621b74ad9d11c66dbe311a884e330a2e",
+        "inliers": 349
+      }
+    ]
+  },
+  {
+    "no": 62,
+    "slug": "jamin-brenn-gpt6.3a",
+    "title": "布雷恩和他的战利品",
+    "artist": "保罗·约瑟·雅明",
+    "year": "1893",
+    "ref": "50cd23bb.jpeg",
+    "environment": "hall",
+    "motif": "shield",
+    "cast": [
+      "Mstand.21.12",
+      "Mreach.43",
+      "Vsit.38.151",
+      "Vsit.58.-8",
+      "Vfold.78",
+      "Vrest.83",
+      "Vsit.67"
+    ],
+    "sources": [
+      {
+        "path": "originals/62.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Le_Brenn_et_sa_part_de_butin_%28Paul_Jamin%29.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/7/70/Le_Brenn_et_sa_part_de_butin_(Paul_Jamin).jpg",
+        "width": 1032,
+        "height": 1400,
+        "sha256": "a4f00d98fad6161dc5ac84e67fbed28376f10c8cca8ca674d810c5cf3ae21ab2",
+        "inliers": 767
+      }
+    ]
+  },
+  {
+    "no": 63,
+    "slug": "rubens-jupiter-and-callisto-gpt6.3a",
+    "title": "朱庇特和卡利斯托",
+    "artist": "彼得·保罗·鲁本斯",
+    "year": "17世纪",
+    "ref": "3cb11665.jpeg",
+    "environment": "grove",
+    "motif": "bow",
+    "cast": [
+      "Vrest.40",
+      "Voffer.65.-49"
+    ],
+    "sources": [
+      {
+        "path": "originals/63.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Jupiter_and_Callisto.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Peter_Paul_Rubens_-_Jupiter_and_Callisto.jpg",
+        "width": 7000,
+        "height": 4717,
+        "sha256": "a802219d2456aef2c8e5365bb9702de0d99f559f5924f6851d8d706f7fdff4f1",
+        "inliers": 401
+      }
+    ]
+  },
+  {
+    "no": 64,
+    "slug": "boucher-setting-of-sun-gpt6.3a",
+    "title": "日落",
+    "artist": "弗朗索瓦·布歇",
+    "year": "1753",
+    "ref": "d36da892.jpeg",
+    "environment": "sea",
+    "motif": "sun",
+    "cast": [
+      "Vdance.13",
+      "Vreach.27",
+      "Mopen.48",
+      "Vfold.66",
+      "Vrest.77",
+      "Mreach.92",
+      "Afloat.55"
+    ],
+    "sources": [
+      {
+        "path": "originals/64.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Boucher_028.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fran%C3%A7ois_Boucher_028.jpg",
+        "width": 1576,
+        "height": 1911,
+        "sha256": "598c77dbe6a284abcb67f5242b202f03d3249b639de0e1ce80453c15b261b802",
+        "inliers": 330
+      }
+    ]
+  },
+  {
+    "no": 65,
+    "slug": "david-mars-disarmed-gpt6.3a",
+    "title": "被维纳斯接触武装的战神玛斯",
+    "artist": "雅克－路易·达维德",
+    "year": "1824",
+    "ref": "df049823.jpeg",
+    "environment": "cloud",
+    "motif": "shield",
+    "cast": [
+      "Vstand.14",
+      "Voffer.28",
+      "Vrest.46",
+      "Msit.63",
+      "Vhair.82",
+      "Vlift.92",
+      "Asit.51"
+    ],
+    "sources": [
+      {
+        "path": "originals/65.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Mars_d%C3%A9sarm%C3%A9_par_V%C3%A9nus.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Jacques-Louis_David_-_Mars_d%C3%A9sarm%C3%A9_par_V%C3%A9nus.jpg",
+        "width": 2996,
+        "height": 3545,
+        "sha256": "b940cb2dc6e5f51263500e37ef9bf5e091f9945ed0570ded978b24bc3b2c019f",
+        "inliers": 505
+      }
+    ]
+  },
+  {
+    "no": 66,
+    "slug": "guerin-morpheus-and-iris-gpt6.3a",
+    "title": "伊里斯和莫菲",
+    "artist": "皮埃尔－纳西斯·盖兰",
+    "year": "1811",
+    "ref": "6c64a80d.jpeg",
+    "environment": "cloud",
+    "motif": "rainbow",
+    "cast": [
+      "Mrest.36",
+      "Vfly.66",
+      "Afloat.84"
+    ],
+    "sources": [
+      {
+        "path": "originals/66.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Guerin_Pierre_Narcisse_-_Morpheus_and_Iris_1811.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/0/09/Guerin_Pierre_Narcisse_-_Morpheus_and_Iris_1811.jpg",
+        "width": 2739,
+        "height": 3840,
+        "sha256": "f5696e8550bc15bdb26d5a05c073550ca24acafe030179a77b8afbdd8f05c8af",
+        "inliers": 275
+      }
+    ]
+  },
+  {
+    "no": 67,
+    "slug": "klinger-blue-hour-gpt6.3a",
+    "title": "蓝色时刻",
+    "artist": "马克斯·克林洛",
+    "year": "1890",
+    "ref": "6c08b37e.jpeg",
+    "environment": "sea",
+    "motif": "moon",
+    "cast": [
+      "Vhair.19",
+      "Msit.51",
+      "Vsit.84"
+    ],
+    "sources": [
+      {
+        "path": "originals/67.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Max_Klinger_%281857-1920%29_l%27_Heure_bleue%2C1890%2Chuile_sur_toile_191%2C5_x_176_cm%2C_Mus%C3%A9e_des_Beaux-Arts_de_Leipzig.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/5/59/Max_Klinger_(1857-1920)_l'_Heure_bleue,1890,huile_sur_toile_191,5_x_176_cm,_Mus%C3%A9e_des_Beaux-Arts_de_Leipzig.jpg",
+        "width": 2857,
+        "height": 3083,
+        "sha256": "15dd04c56f7248243769516ba6c7e04ac02e3ad0ecd789f27db0d1e45c1490d8",
+        "inliers": 151
+      }
+    ]
+  },
+  {
+    "no": 68,
+    "slug": "moreau-jason-gpt6.3a",
+    "title": "杰森",
+    "artist": "居斯塔夫·莫罗",
+    "year": "1865",
+    "ref": "25845e8e.jpeg",
+    "environment": "grove",
+    "motif": "spear",
+    "cast": [
+      "Mstand.43",
+      "Vreach.66"
+    ],
+    "sources": [
+      {
+        "path": "originals/68.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Moreau_-_Jason_et_M%C3%A9d%C3%A9e.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/9/91/Moreau_-_Jason_et_M%C3%A9d%C3%A9e.jpg",
+        "width": 1701,
+        "height": 3035,
+        "sha256": "c245603b821ac8e48d1ae1007851bd9f1c6f383fc6a9719b6801fad6a9f10736",
+        "inliers": 472
+      }
+    ]
+  },
+  {
+    "no": 69,
+    "slug": "renoir-large-bathers-gpt6.3a",
+    "title": "大浴女",
+    "artist": "皮耶尔·奥古斯特·雷诺阿",
+    "year": "1887",
+    "ref": "852a4d33.jpeg",
+    "environment": "grove",
+    "motif": "lilies",
+    "cast": [
+      "Vsit.19.62",
+      "Vstand.41.-20",
+      "Vreach.72.153",
+      "Vbend.80",
+      "Vstand.93"
+    ],
+    "sources": [
+      {
+        "path": "originals/69.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Pierre-Auguste_Renoir,_French_-_The_Large_Bathers_-_Google_Art_Project.jpg",
+        "width": 6725,
+        "height": 4609,
+        "sha256": "e6af8ceaa7cdb28566ee63f72ec029ea09457c1063fc8c52f888b99f13b18cf5",
+        "inliers": 0
+      }
+    ]
+  },
+  {
+    "no": 70,
+    "slug": "collier-lady-godiva-gpt6.3a",
+    "title": "马背上的Godiva夫人",
+    "artist": "约翰·柯里",
+    "year": "1898",
+    "ref": "0881fb83.jpeg",
+    "environment": "city",
+    "motif": "horse",
+    "cast": [
+      "Vride.50.-88"
+    ],
+    "sources": [
+      {
+        "path": "originals/70.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:John_Collier_-_Lady_Godiva_-_c_1898_-_Herbert_Art_Gallery_and_Museum.jpg",
+        "download": "https://upload.wikimedia.org/wikipedia/commons/1/13/John_Collier_-_Lady_Godiva_-_c_1898_-_Herbert_Art_Gallery_and_Museum.jpg",
+        "width": 4000,
+        "height": 3091,
+        "sha256": "b92e51f5a7948de8ea37aa89de53c7995267f454201d84f1b3cbdd627335e4c7",
+        "inliers": 0
+      }
+    ]
+  }
+]

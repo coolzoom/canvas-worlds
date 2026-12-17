@@ -23,3 +23,12 @@ scenes/birth-of-venus-gemini4neon/index.html
 scenes/birth-of-venus-gemini4neon/venus-360.html
 scenes/birth-of-venus-gemini4neon/venus-ensemble.html
 scenes/birth-of-venus-gemini4neon/immersion/venus.bin
+
+# Local study collection, original files and offline packages
+/collection/originals/
+/collection/gallery.html
+/collection/.cache/
+/scenes/*-gpt6.3a/study.html
+/scenes/*-gpt6.3a/texture*.jpg
+/scenes/*-gpt6.3a/thumb.jpg
+/collection/progress.html

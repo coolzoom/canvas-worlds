@@ -1,0 +1,16 @@
+{
+  "title": "Guerin Morpheus And Iris",
+  "titleZh": "伊里斯和莫菲",
+  "artist": "皮埃尔－纳西斯·盖兰",
+  "year": "1811",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

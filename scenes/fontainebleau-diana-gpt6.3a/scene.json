@@ -1,0 +1,16 @@
+{
+  "title": "Fontainebleau Diana",
+  "titleZh": "狩猎女神黛安娜",
+  "artist": "方德来宾画派作",
+  "year": "约1550",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

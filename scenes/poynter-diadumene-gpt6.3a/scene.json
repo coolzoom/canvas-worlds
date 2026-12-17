@@ -1,0 +1,16 @@
+{
+  "title": "Poynter Diadumene",
+  "titleZh": "系头带",
+  "artist": "爱德华·约翰·波因特",
+  "year": "1884",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

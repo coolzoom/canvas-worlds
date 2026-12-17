@@ -68,8 +68,6 @@ function stone(p,base){
       vec3 cloth=silk*(.945+.055*pleats);
       if(abs(R.y-.52)<.06 || abs(R.y-shoulder)<.04 || abs(R.y+.93)<.03)cloth=vec3(.87,.64,.34);
       stone=mix(stone,cloth,fabric);
-    }else if(kind==1. && abs(R.x)<2.05 && R.y<.15+.09*R.x){
-      stone=mix(vec3(.18,.32,.34),vec3(.24,.45,.46),.5+.5*sin(6.*R.x+14.*R.y));
     }
     vec3 lit=stone*mix(vec3(.49,.446,.502),vec3(1.05,1.015,.963),smoothstep(-.13,1.03,form));
     lit+=vec3(.14,.125,.082)*max(dot(n,b),0.)+vec3(.013,.052,.068)*max(-n.y,0.);
@@ -165,17 +163,14 @@ function features(p,base){
    bead(g,mats[i%4],[t*.54,-.74+.34*t*t+rand()*.16,.92-.39*t*t],[.14,.28-rand()*.08,.14],9);
   }
  }
- if(p.wreath||p.star){
+ if(p.wreath){
   const ring=Array.from({length:48},(_,i)=>cap(i/47,.805,1.13));
-  strand(scalp,ring,p.star?.021:.045,gold,48);
+  strand(scalp,ring,.045,gold,48);
   for(let i=0;i<36;i++){
    const pt=cap(i/36,.805,1.148);
-   if(p.star)bead(scalp,i%3?gold:enamel,pt,[.037,.038,.038],7);
-   else {
-    const l=bead(scalp,leaf,pt,[.086,.227,.046],9);
-    l.rotation.set(0,i/36*tau,i%2?.83:-.83,'YXZ');
-    if(i%3===0)bead(scalp,bloom,pt.map(v=>v*1.068),[.095,.102,.094],8);
-   }
+   const l=bead(scalp,leaf,pt,[.086,.227,.046],9);
+   l.rotation.set(0,i/36*tau,i%2?.83:-.83,'YXZ');
+   if(i%3===0)bead(scalp,bloom,pt.map(v=>v*1.068),[.095,.102,.094],8);
   }
  }
  merge(g);
@@ -225,8 +220,8 @@ function tresses(parent,p,j){
  };
  return g;
 }
-function wings(g){
- const down=material(0xf8e8d0,{side:T.DoubleSide});
+function wings(g,wind=false){
+ const down=material(wind?0x655344:0xf8e8d0,{side:T.DoubleSide});
  const cord=material(0xe2c293,{side:T.DoubleSide});
  for(const d of [-1,1]){
   for(let i=0;i<13;i++){
@@ -248,14 +243,13 @@ function wings(g){
 }
 function garment(g,p){
  const cloth=material(p.silk||0x407f7f,{side:T.DoubleSide});
- const size=p.type==='A'?1:2.16;
  const hem=(u,v)=>{
   const a=u*tau,fold=.056*S(a*14+v*1.78)+.039*S(a*9+v*1.4);
-  const r=(p.type==='A'?.73:.85)+v*.40+fold*((p.type==='M'?.13:.43)+.65*v);
-  return [size*r*S(a),size*((p.type==='A'?.56:.35)-v*1.30+.08*C(a+1)+.09*S(a*5)*v),size*(r*.815*C(a)+(p.type==='M'?.076:-.06)+.062*v)];
+  const r=.73+v*.40+fold*(.43+.65*v);
+  return [r*S(a),.56-v*1.30+.08*C(a+1)+.09*S(a*5)*v,r*.815*C(a)-.06+.062*v];
  };
  add(g,surface(80,10,hem),cloth);
- for(const end of [.02,.96])strand(g,Array.from({length:91},(_,i)=>hem(i/90,end)),.031*size,gold,100,5);
+ for(const end of [.02,.96])strand(g,Array.from({length:91},(_,i)=>hem(i/90,end)),.031,gold,100,5);
  merge(g);
 }
 function trumpet(g,j,base,p){
@@ -283,22 +277,16 @@ export function actor(base,p){
  const body=add(group,rig.geo,stone(p,base));body.name=p.name+' · 骨骼蒙皮';
  const head=features(p,base);group.add(head);
  let feathers,fabric,hair,shell;
- if(p.type==='A'){feathers=cluster(group);wings(feathers)}
- if(p.type!=='V'){fabric=cluster(group);garment(fabric,p)}
+ if(p.type==='A'||p.winged){
+  feathers=cluster(group);wings(feathers,p.winged);
+  if(p.winged)feathers.scale.set(2.9,2.26,3.55);
+ }
+ if(p.type==='A'){fabric=cluster(group);garment(fabric,p)}
  if(p.star||p.long||p.wreath)hair=tresses(group,p,j);
  if(p.horn)shell=cluster(group);
  const guide=cluster(group);
  const guideNodes=new T.MeshBasicMaterial({color:0xffe399,depthTest:false,depthWrite:false});
  const guideLinks=new T.MeshBasicMaterial({color:0x155a56,depthTest:false,depthWrite:false});
- const jewels=[];
- if(p.type!=='A'){
-  for(const s of ['L','R']){
-   const o=cluster(group),k='lowerarm02.'+s;
-   const r=p.type==='M'?.341:.273;
-   for(const dy of [-.045,.045])add(o,new T.TorusGeometry(r,.024,7,30),gold,0,dy,0).rotation.x=pi/2;
-   jewels.push({o,k});
-  }
- }
  const guides=['spine05','spine04','spine03','spine02','spine01','neck01','neck02','neck03','head',
   ...['.L','.R'].flatMap(s=>['pelvis','upperleg01','upperleg02','lowerleg01','lowerleg02','foot','clavicle','shoulder01','upperarm01','upperarm02','lowerarm01','lowerarm02','wrist','metacarpal2','finger3-1','finger3-2','finger3-3'].map(k=>k+s))];
  let joints=j;
@@ -312,11 +300,6 @@ export function actor(base,p){
   if(shell){
    shell.traverse(o=>{if(o.isMesh){o.geometry.dispose();if(o.material!==gold)o.material.dispose()}});
    shell.clear();trumpet(shell,joints,base,p);
-  }
-  for(const {o,k} of jewels){
-   const {start,end}=joints[k];
-   o.position.copy(start).lerp(end,.81);
-   o.quaternion.setFromUnitVectors(vec(0,1,0),end.clone().sub(start).normalize());
   }
   if(guide.visible){
    guide.children.forEach(o=>o.geometry.dispose());guide.clear();
