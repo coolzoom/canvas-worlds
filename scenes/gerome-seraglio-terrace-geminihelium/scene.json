@@ -1,0 +1,16 @@
+{
+  "title": "Gerome Seraglio Terrace (Helium)",
+  "titleZh": "后宫露台（Helium）",
+  "artist": "让·莱昂·热罗姆",
+  "year": "19世纪",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

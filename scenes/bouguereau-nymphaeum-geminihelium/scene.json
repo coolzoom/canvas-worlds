@@ -1,0 +1,16 @@
+{
+  "title": "Bouguereau Nymphaeum (Helium)",
+  "titleZh": "仙女（Helium）",
+  "artist": "阿道夫·咸廉·布格罗",
+  "year": "1878",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

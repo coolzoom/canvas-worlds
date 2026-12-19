@@ -1,0 +1,16 @@
+{
+  "title": "Rubens Jupiter And Callisto (Helium)",
+  "titleZh": "朱庇特和卡利斯托（Helium）",
+  "artist": "彼得·保罗·鲁本斯",
+  "year": "17世纪",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Baldung Music And Prudence (Helium)",
+  "titleZh": "持乐谱和持镜子的女子（Helium）",
+  "artist": "汉斯·巴尔东·格里恩",
+  "year": "1529",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Vien Greek Bath (Mixed)",
+  "titleZh": "沐浴的希腊贵妇人（融合版）",
+  "artist": "维安",
+  "year": "1767",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

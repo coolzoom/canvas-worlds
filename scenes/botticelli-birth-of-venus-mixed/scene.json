@@ -1,0 +1,16 @@
+{
+  "title": "Botticelli Birth Of Venus (Mixed)",
+  "titleZh": "维纳斯的诞生（融合版）",
+  "artist": "波提切利",
+  "year": "约1485",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Boucher Diana Bathing (Mixed)",
+  "titleZh": "狄安娜出浴（融合版）",
+  "artist": "布歇",
+  "year": "1742",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

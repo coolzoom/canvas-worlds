@@ -1,0 +1,16 @@
+{
+  "title": "Henner Susanna (Helium)",
+  "titleZh": "浴中的苏珊娜（Helium）",
+  "artist": "让·雅克·埃内",
+  "year": "1865",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

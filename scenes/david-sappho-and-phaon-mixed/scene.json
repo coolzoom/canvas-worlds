@@ -1,0 +1,16 @@
+{
+  "title": "David Sappho And Phaon (Mixed)",
+  "titleZh": "萨福和帕沃（融合版）",
+  "artist": "大卫",
+  "year": "1809",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

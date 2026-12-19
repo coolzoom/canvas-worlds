@@ -1,0 +1,16 @@
+{
+  "title": "Titian Venus Of Urbino (Helium)",
+  "titleZh": "乌尔比诺的维纳斯（Helium）",
+  "artist": "提香",
+  "year": "1538",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Michelangelo Creation Of Adam (Helium)",
+  "titleZh": "创造亚当（Helium）",
+  "artist": "米开朗琪罗",
+  "year": "约1511",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

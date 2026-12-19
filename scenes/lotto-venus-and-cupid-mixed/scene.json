@@ -1,0 +1,16 @@
+{
+  "title": "Lotto Venus And Cupid (Mixed)",
+  "titleZh": "维纳斯和丘比特（融合版）",
+  "artist": "洛伦佐·洛托",
+  "year": "约1520年代",
+  "preview": "emblem.svg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

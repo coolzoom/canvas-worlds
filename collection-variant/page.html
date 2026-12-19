@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>画境漫游</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:radial-gradient(ellipse at 50% 44%,#2e3437,#10171b 82%);font:14px -apple-system,BlinkMacSystemFont,"PingFang SC",system-ui,sans-serif;color:#fcf4e1;overflow:hidden}
+canvas,#flat{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block;outline:none}
+#flat{display:flex;align-items:center;justify-content:center;gap:8px}
+#flat img{max-height:76%;max-width:91%;object-fit:contain;box-shadow:0 22px 60px #0006;user-select:none;pointer-events:none}
+#flat img:not(:only-child){max-width:46%}
+header,footer,aside,#hint{position:fixed;z-index:3}
+header,footer{display:flex;align-items:center;justify-content:space-between;left:0;right:0;padding:18px 2.6vw;gap:12px;pointer-events:none}
+header{top:0}footer{bottom:0}
+header>*,footer>*{pointer-events:auto}
+.brand-pill{padding:8px 16px;border-radius:18px;background:rgba(15,24,28,.64);border:1px solid rgba(239,214,166,.26);backdrop-filter:blur(14px);box-shadow:0 8px 24px #0003}
+a{color:inherit;text-decoration:none}small{color:#efd090;font-size:10.5px;letter-spacing:2.2px}
+h1{font:500 clamp(18px,1.9vw,28px)/1.2 "Songti SC",Georgia,serif;letter-spacing:.06em;margin:2px 0}
+#info{color:#e6e1d6;font-size:11.5px}
+nav,section,.slider{display:flex;align-items:center;gap:3px}
+nav,aside{background:rgba(14,23,27,.84);box-shadow:0 8px 24px #0003;border:1px solid rgba(235,212,168,.26);backdrop-filter:blur(16px);border-radius:24px;padding:4px 6px}
+button,select,.btn{border:0;border-radius:20px;background:transparent;color:inherit;padding:8px 13px;font:inherit;cursor:pointer;white-space:nowrap}
+button:hover,a.btn:hover,select:hover{background:#ffffff1c}
+button[aria-pressed=true]{background:#eed29a;color:#182426;font-weight:600}
+aside{right:2.6vw;top:106px;padding:18px;width:270px;max-height:calc(100dvh - 210px);overflow:auto;border-radius:16px}
+aside select,aside input[type=range]{width:100%;margin:6px 0}
+aside option{background:#182428;color:#fcf4e1}
+input{accent-color:#eed29a;width:105px}
+aside label{display:block;margin:7px 0}
+aside button{background:#ffffff14;margin:4px 0;font-size:12.5px;padding:7px 11px}
+aside button[aria-pressed=true]{background:#eed29a;color:#182426}
+#hint{bottom:78px;left:50%;transform:translateX(-50%);padding:5px 14px;border-radius:999px;background:rgba(14,23,27,.64);border:1px solid rgba(235,212,168,.2);color:#f8eed8;font-size:12px;white-space:nowrap;pointer-events:none}
+.slider{padding:0 10px;font-size:12px}#loading{position:fixed;inset:45% 0 auto;text-align:center;letter-spacing:.18em}
+[hidden]{display:none!important}body.hide header,body.hide footer,body.hide aside,body.hide #hint{display:none}
+#reference{position:fixed;left:2.6vw;top:19%;display:flex;align-items:center;max-width:29vw;background:#122122d6;padding:8px;border:1px solid #d9b47977;box-shadow:0 10px 34px #10191855;cursor:pointer;border-radius:8px}
+#reference img{max-height:45vh;max-width:26vw;object-fit:contain}#reference img:not(:only-child){max-width:12vw}
+@media(max-width:760px){header,footer{flex-direction:column;gap:6px;text-align:center;padding:10px 6px}button,.btn{padding:6px 9px;font-size:11.5px}h1{font-size:17px}#info{font-size:10.5px}#hint{bottom:104px;font-size:11px}aside{top:126px;max-height:calc(100dvh - 230px)}#flat img{max-height:64%}small{font-size:9.5px}.brand-pill{padding:5px 12px}}
+@media(max-width:430px){#mode button{padding:6px 7px}#reference{padding:3px;top:18%;left:1vw}}
+</style>
+<body>
+<div id="flat" hidden></div><div id="loading">正在布展 …</div>
+<header>
+<div class="brand-pill"><a href="__GALLERY__"><small id="no"></small></a><h1></h1><div id="info"></div></div>
+<nav id="mode"><button id="original">原画</button><button id="relief">浮雕</button><button id="clay">素描浮雕</button><button id="space">360° 雕塑</button><button id="compare" hidden>对照</button><button id="pose">调姿</button></nav>
+</header>
+<div id="reference" hidden title="点按关闭对照"></div><aside id="panel" hidden>
+<small>人物工坊　/　POSE</small>
+<select id="person" aria-label="人物"></select>
+<select id="joint" aria-label="关节"></select>
+<div id="axes"></div>
+<button id="guide">显示骨架</button> <button id="solo">单人环绕</button>
+<button id="clear">还原此人</button> <button id="save">导出姿势</button>
+<button id="restore">读入姿势</button> <button id="photo">保存画面</button><input type="file" accept=".json" id="input" hidden>
+</aside>
+<div id="hint"></div>
+<footer>
+<nav><a id="prev" class="btn">←</a><a href="__GALLERY__" class="btn">目录</a><a id="next" class="btn">→</a></nav>
+<nav><label class="slider" id="strength">景深 <input id="amount" type="range" min="0" max="100" value="62"></label><button id="spin">环视</button><button id="walk">漫游</button><button id="xr" hidden>VR</button><button id="reset">复位</button><button id="full">全屏</button></nav>
+</footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>__CODE__</script>
+</body></html>

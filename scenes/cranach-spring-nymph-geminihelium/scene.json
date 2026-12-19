@@ -1,0 +1,16 @@
+{
+  "title": "Cranach Spring Nymph (Helium)",
+  "titleZh": "躺卧的泉源仙女（Helium）",
+  "artist": "老卢卡斯·克拉纳赫",
+  "year": "1518",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

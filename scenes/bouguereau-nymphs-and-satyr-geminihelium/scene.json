@@ -1,0 +1,16 @@
+{
+  "title": "Bouguereau Nymphs And Satyr (Helium)",
+  "titleZh": "森林之神与仙女们（Helium）",
+  "artist": "布格罗",
+  "year": "1873",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

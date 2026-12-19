@@ -1,0 +1,16 @@
+{
+  "title": "Hayez Ruth (Helium)",
+  "titleZh": "路得（Helium）",
+  "artist": "海兹",
+  "year": "约1853",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

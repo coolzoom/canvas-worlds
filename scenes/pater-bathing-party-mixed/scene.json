@@ -1,0 +1,16 @@
+{
+  "title": "Pater Bathing Party (Mixed)",
+  "titleZh": "公园里的浴女（融合版）",
+  "artist": "让－布蒂斯特·帕泰尔",
+  "year": "约1725",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

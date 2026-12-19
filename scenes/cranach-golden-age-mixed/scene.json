@@ -1,0 +1,16 @@
+{
+  "title": "Cranach Golden Age (Mixed)",
+  "titleZh": "黄金时代（融合版）",
+  "artist": "老卢卡斯·克拉纳赫",
+  "year": "约1530",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

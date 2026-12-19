@@ -1,0 +1,16 @@
+{
+  "title": "Lecomte White Slave (Mixed)",
+  "titleZh": "白奴（融合版）",
+  "artist": "让·勒扎特·迪·努伊",
+  "year": "1888",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Gerome Hookah Lighter (Helium)",
+  "titleZh": "吹水烟筒的风骚女人（Helium）",
+  "artist": "让－莱昂·热罗姆",
+  "year": "1898",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

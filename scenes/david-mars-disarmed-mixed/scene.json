@@ -1,0 +1,16 @@
+{
+  "title": "David Mars Disarmed (Mixed)",
+  "titleZh": "被维纳斯接触武装的战神玛斯（融合版）",
+  "artist": "雅克－路易·达维德",
+  "year": "1824",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

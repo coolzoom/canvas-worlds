@@ -1,0 +1,16 @@
+{
+  "title": "Mantegna Parnassus (Mixed)",
+  "titleZh": "巴那斯山（融合版）",
+  "artist": "安德烈亚·曼泰尼亚",
+  "year": "约1497",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

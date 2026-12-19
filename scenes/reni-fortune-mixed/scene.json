@@ -1,0 +1,16 @@
+{
+  "title": "Reni Fortune (Mixed)",
+  "titleZh": "命运（融合版）",
+  "artist": "圭多·雷尼",
+  "year": "约1623",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

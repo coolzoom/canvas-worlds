@@ -1,0 +1,16 @@
+{
+  "title": "Vien Greek Bath (Helium)",
+  "titleZh": "沐浴的希腊贵妇人（Helium）",
+  "artist": "维安",
+  "year": "1767",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

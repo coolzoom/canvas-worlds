@@ -1,0 +1,16 @@
+{
+  "title": "Ingres Source (Helium)",
+  "titleZh": "泉（Helium）",
+  "artist": "安格尔",
+  "year": "1856",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

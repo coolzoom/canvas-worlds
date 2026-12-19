@@ -1,0 +1,16 @@
+{
+  "title": "Watteau Toilette (Helium)",
+  "titleZh": "梳妆（Helium）",
+  "artist": "让－安托万·华托",
+  "year": "约1716",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

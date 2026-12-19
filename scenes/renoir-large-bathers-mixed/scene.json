@@ -1,0 +1,16 @@
+{
+  "title": "Renoir Large Bathers (Mixed)",
+  "titleZh": "大浴女（融合版）",
+  "artist": "皮耶尔·奥古斯特·雷诺阿",
+  "year": "1887",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

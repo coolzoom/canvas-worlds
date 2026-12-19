@@ -1,0 +1,16 @@
+{
+  "title": "Chlebowski Slave Sale (Helium)",
+  "titleZh": "女奴的买卖（Helium）",
+  "artist": "斯坦尼斯拉斯·冯·赫洛博斯基",
+  "year": "1879",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

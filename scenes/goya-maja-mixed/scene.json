@@ -1,0 +1,16 @@
+{
+  "title": "Goya Maja (Mixed)",
+  "titleZh": "裸体的玛哈（融合版）",
+  "artist": "弗朗西斯科·德·戈雅－卢西恩特斯",
+  "year": "约1800",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

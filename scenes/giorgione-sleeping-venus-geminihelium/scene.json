@@ -1,0 +1,16 @@
+{
+  "title": "Giorgione Sleeping Venus (Helium)",
+  "titleZh": "沉睡的维纳斯（Helium）",
+  "artist": "乔尔乔内",
+  "year": "约1510",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

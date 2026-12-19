@@ -1,0 +1,16 @@
+{
+  "title": "Piombo Death Of Adonis (Helium)",
+  "titleZh": "美少年阿多尼斯之死（Helium）",
+  "artist": "塞巴斯蒂亚诺·德尔·皮翁博",
+  "year": "约1512",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

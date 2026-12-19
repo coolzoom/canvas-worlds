@@ -1,0 +1,16 @@
+{
+  "title": "Ingres Grande Odalisque (Mixed)",
+  "titleZh": "大宫女（融合版）",
+  "artist": "安格尔",
+  "year": "1814",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

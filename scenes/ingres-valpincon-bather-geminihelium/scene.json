@@ -1,0 +1,16 @@
+{
+  "title": "Ingres Valpincon Bather (Helium)",
+  "titleZh": "瓦尔松的浴女（Helium）",
+  "artist": "安格尔",
+  "year": "1808",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Titian Bacchanal (Mixed)",
+  "titleZh": "酒神祭（融合版）",
+  "artist": "提香",
+  "year": "约1524",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

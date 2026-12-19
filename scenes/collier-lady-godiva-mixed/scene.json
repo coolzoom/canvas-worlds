@@ -1,0 +1,16 @@
+{
+  "title": "Collier Lady Godiva (Mixed)",
+  "titleZh": "马背上的Godiva夫人（融合版）",
+  "artist": "约翰·柯里",
+  "year": "1898",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

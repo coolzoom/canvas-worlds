@@ -1,0 +1,16 @@
+{
+  "title": "Gerome Roman Slave Market (Helium)",
+  "titleZh": "拍卖奴隶（Helium）",
+  "artist": "让-莱昂·热罗姆",
+  "year": "1884",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

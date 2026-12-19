@@ -1,0 +1,16 @@
+{
+  "title": "Debat Ponsan Massage (Mixed)",
+  "titleZh": "按摩（融合版）",
+  "artist": "爱德华·德巴－蓬桑",
+  "year": "1883",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

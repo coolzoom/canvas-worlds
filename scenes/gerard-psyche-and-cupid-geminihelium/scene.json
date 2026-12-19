@@ -1,0 +1,16 @@
+{
+  "title": "Gerard Psyche And Cupid (Helium)",
+  "titleZh": "普赛克第一次接受爱神之吻（Helium）",
+  "artist": "弗朗索瓦·热拉尔",
+  "year": "1798",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

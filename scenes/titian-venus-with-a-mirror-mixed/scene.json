@@ -1,0 +1,16 @@
+{
+  "title": "Titian Venus With A Mirror (Mixed)",
+  "titleZh": "镜前维纳斯与两个小天使（融合版）",
+  "artist": "提香",
+  "year": "约1555",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Piombo Death Of Adonis (Mixed)",
+  "titleZh": "美少年阿多尼斯之死（融合版）",
+  "artist": "塞巴斯蒂亚诺·德尔·皮翁博",
+  "year": "约1512",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

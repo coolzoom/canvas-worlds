@@ -1,0 +1,621 @@
+{
+  "1": {
+    "top": "#22201f",
+    "mid": "#5e4836",
+    "bot": "#3b2e22",
+    "accent": "#a07d5e",
+    "luma": 0.281,
+    "topLuma": 0.127,
+    "dark": true
+  },
+  "2": {
+    "top": "#9c8966",
+    "mid": "#5c4628",
+    "bot": "#9b825c",
+    "accent": "#c5a473",
+    "luma": 0.407,
+    "topLuma": 0.544,
+    "dark": false
+  },
+  "3": {
+    "top": "#555454",
+    "mid": "#72593d",
+    "bot": "#5f4b2a",
+    "accent": "#977553",
+    "luma": 0.375,
+    "topLuma": 0.331,
+    "dark": false
+  },
+  "4": {
+    "top": "#70705f",
+    "mid": "#4f3d23",
+    "bot": "#332316",
+    "accent": "#785f38",
+    "luma": 0.284,
+    "topLuma": 0.43,
+    "dark": false
+  },
+  "5": {
+    "top": "#30333a",
+    "mid": "#465468",
+    "bot": "#a38e84",
+    "accent": "#b1938b",
+    "luma": 0.418,
+    "topLuma": 0.2,
+    "dark": true
+  },
+  "6": {
+    "top": "#2e2d1f",
+    "mid": "#4a3d25",
+    "bot": "#6e4b2c",
+    "accent": "#ae8f5c",
+    "luma": 0.277,
+    "topLuma": 0.171,
+    "dark": true
+  },
+  "7": {
+    "top": "#2c3336",
+    "mid": "#454b4d",
+    "bot": "#252320",
+    "accent": "#b89362",
+    "luma": 0.22,
+    "dark": true
+  },
+  "8": {
+    "top": "#606659",
+    "mid": "#a68d67",
+    "bot": "#927e5e",
+    "accent": "#ad9368",
+    "luma": 0.48,
+    "topLuma": 0.387,
+    "dark": false
+  },
+  "9": {
+    "top": "#56402a",
+    "mid": "#61432b",
+    "bot": "#60462b",
+    "accent": "#8b663e",
+    "luma": 0.312,
+    "topLuma": 0.267,
+    "dark": false
+  },
+  "10": {
+    "top": "#867049",
+    "mid": "#aaa172",
+    "bot": "#7d7448",
+    "accent": "#ae9354",
+    "luma": 0.506,
+    "topLuma": 0.448,
+    "dark": false
+  },
+  "11": {
+    "top": "#181103",
+    "mid": "#392e0b",
+    "bot": "#584a0d",
+    "accent": "#8d7433",
+    "luma": 0.225,
+    "topLuma": 0.069,
+    "dark": true
+  },
+  "12": {
+    "top": "#453b2c",
+    "mid": "#534b3a",
+    "bot": "#433c32",
+    "accent": "#b39a76",
+    "luma": 0.323,
+    "topLuma": 0.236,
+    "dark": false
+  },
+  "13": {
+    "top": "#483b26",
+    "mid": "#352d1a",
+    "bot": "#403824",
+    "accent": "#806245",
+    "luma": 0.265,
+    "topLuma": 0.237,
+    "dark": false
+  },
+  "14": {
+    "top": "#c7c1ae",
+    "mid": "#b09476",
+    "bot": "#9e976e",
+    "accent": "#a48451",
+    "luma": 0.594,
+    "topLuma": 0.755,
+    "dark": false
+  },
+  "15": {
+    "top": "#613e1c",
+    "mid": "#6f502d",
+    "bot": "#442c17",
+    "accent": "#976732",
+    "luma": 0.304,
+    "topLuma": 0.269,
+    "dark": false
+  },
+  "16": {
+    "top": "#586861",
+    "mid": "#56524a",
+    "bot": "#595649",
+    "accent": "#8f7a74",
+    "luma": 0.388,
+    "topLuma": 0.385,
+    "dark": false
+  },
+  "17": {
+    "top": "#2b2414",
+    "mid": "#584028",
+    "bot": "#372b16",
+    "accent": "#816241",
+    "luma": 0.242,
+    "topLuma": 0.142,
+    "dark": true
+  },
+  "18": {
+    "top": "#d9c0b1",
+    "mid": "#816352",
+    "bot": "#6f5545",
+    "accent": "#b8704d",
+    "luma": 0.495,
+    "topLuma": 0.776,
+    "dark": false
+  },
+  "19": {
+    "top": "#846842",
+    "mid": "#956139",
+    "bot": "#653b17",
+    "accent": "#a16333",
+    "luma": 0.375,
+    "topLuma": 0.424,
+    "dark": false
+  },
+  "20": {
+    "top": "#3b3c3b",
+    "mid": "#7a695c",
+    "bot": "#886f5d",
+    "accent": "#8e7360",
+    "luma": 0.434,
+    "topLuma": 0.234,
+    "dark": false
+  },
+  "21": {
+    "top": "#443926",
+    "mid": "#433225",
+    "bot": "#54402e",
+    "accent": "#866845",
+    "luma": 0.303,
+    "topLuma": 0.228,
+    "dark": false
+  },
+  "22": {
+    "top": "#60420d",
+    "mid": "#f7be5c",
+    "bot": "#db940b",
+    "accent": "#eea910",
+    "luma": 0.545,
+    "topLuma": 0.27,
+    "dark": false
+  },
+  "23": {
+    "top": "#37302f",
+    "mid": "#443839",
+    "bot": "#946655",
+    "accent": "#936758",
+    "luma": 0.334,
+    "topLuma": 0.196,
+    "dark": true
+  },
+  "24": {
+    "top": "#150803",
+    "mid": "#23170f",
+    "bot": "#1d1109",
+    "accent": "#ab8350",
+    "luma": 0.175,
+    "topLuma": 0.044,
+    "dark": true
+  },
+  "25": {
+    "top": "#9aa0b3",
+    "mid": "#907a63",
+    "bot": "#483a23",
+    "accent": "#af8b68",
+    "luma": 0.447,
+    "topLuma": 0.629,
+    "dark": false
+  },
+  "26": {
+    "top": "#4b5653",
+    "mid": "#656a64",
+    "bot": "#8a766a",
+    "accent": "#c99983",
+    "luma": 0.444,
+    "topLuma": 0.323,
+    "dark": false
+  },
+  "28": {
+    "top": "#322b1b",
+    "mid": "#221f19",
+    "bot": "#75674d",
+    "accent": "#684e22",
+    "luma": 0.255,
+    "topLuma": 0.17,
+    "dark": true
+  },
+  "29": {
+    "top": "#281611",
+    "mid": "#481f17",
+    "bot": "#593723",
+    "accent": "#84522b",
+    "luma": 0.21,
+    "topLuma": 0.105,
+    "dark": true
+  },
+  "30": {
+    "top": "#a9b285",
+    "mid": "#91805b",
+    "bot": "#5c584a",
+    "accent": "#c9ae72",
+    "luma": 0.485,
+    "topLuma": 0.667,
+    "dark": false
+  },
+  "31": {
+    "top": "#263f38",
+    "mid": "#4c462a",
+    "bot": "#4b381f",
+    "accent": "#735535",
+    "luma": 0.283,
+    "topLuma": 0.215,
+    "dark": true
+  },
+  "32": {
+    "top": "#492d1c",
+    "mid": "#614b28",
+    "bot": "#917857",
+    "accent": "#9c6131",
+    "luma": 0.362,
+    "topLuma": 0.202,
+    "dark": true
+  },
+  "33": {
+    "top": "#9d8768",
+    "mid": "#8a684b",
+    "bot": "#70573e",
+    "accent": "#b88056",
+    "luma": 0.456,
+    "topLuma": 0.541,
+    "dark": false
+  },
+  "34": {
+    "top": "#37281b",
+    "mid": "#8f694a",
+    "bot": "#54261b",
+    "accent": "#a67b52",
+    "luma": 0.316,
+    "topLuma": 0.169,
+    "dark": true
+  },
+  "35": {
+    "top": "#54574f",
+    "mid": "#73756a",
+    "bot": "#8f7965",
+    "accent": "#cfa484",
+    "luma": 0.449,
+    "topLuma": 0.334,
+    "dark": false
+  },
+  "36": {
+    "top": "#55554b",
+    "mid": "#685c44",
+    "bot": "#5b432e",
+    "accent": "#af8a46",
+    "luma": 0.373,
+    "topLuma": 0.329,
+    "dark": false
+  },
+  "37": {
+    "top": "#958d98",
+    "mid": "#4f453c",
+    "bot": "#41352d",
+    "accent": "#6c5b50",
+    "luma": 0.387,
+    "topLuma": 0.567,
+    "dark": false
+  },
+  "38": {
+    "top": "#777b70",
+    "mid": "#675c4d",
+    "bot": "#786a52",
+    "accent": "#8e7b5c",
+    "luma": 0.415,
+    "topLuma": 0.473,
+    "dark": false
+  },
+  "39": {
+    "top": "#543829",
+    "mid": "#604b34",
+    "bot": "#5d4126",
+    "accent": "#9d8158",
+    "luma": 0.329,
+    "topLuma": 0.246,
+    "dark": false
+  },
+  "40": {
+    "top": "#a39a8c",
+    "mid": "#aa8a67",
+    "bot": "#694935",
+    "accent": "#9d7a50",
+    "luma": 0.482,
+    "topLuma": 0.608,
+    "dark": false
+  },
+  "41": {
+    "top": "#3c3a26",
+    "mid": "#3c3a25",
+    "bot": "#303223",
+    "accent": "#787046",
+    "luma": 0.271,
+    "topLuma": 0.221,
+    "dark": false
+  },
+  "42": {
+    "top": "#2e270d",
+    "mid": "#594b43",
+    "bot": "#604725",
+    "accent": "#7c5241",
+    "luma": 0.321,
+    "topLuma": 0.15,
+    "dark": true
+  },
+  "43": {
+    "top": "#ba8354",
+    "mid": "#bb9375",
+    "bot": "#c8a68b",
+    "accent": "#c58854",
+    "luma": 0.594,
+    "topLuma": 0.557,
+    "dark": false
+  },
+  "44": {
+    "top": "#505135",
+    "mid": "#5d5430",
+    "bot": "#5e4a27",
+    "accent": "#745d33",
+    "luma": 0.36,
+    "topLuma": 0.304,
+    "dark": false
+  },
+  "45": {
+    "top": "#0d0c10",
+    "mid": "#6f361e",
+    "bot": "#dfb888",
+    "accent": "#ca8d49",
+    "luma": 0.368,
+    "topLuma": 0.05,
+    "dark": true
+  },
+  "46": {
+    "top": "#211f19",
+    "mid": "#624d31",
+    "bot": "#5e472a",
+    "accent": "#967a52",
+    "luma": 0.289,
+    "topLuma": 0.121,
+    "dark": true
+  },
+  "47": {
+    "top": "#d2daea",
+    "mid": "#76684a",
+    "bot": "#5a422a",
+    "accent": "#a5874e",
+    "luma": 0.512,
+    "topLuma": 0.853,
+    "dark": false
+  },
+  "48": {
+    "top": "#4b3a1c",
+    "mid": "#816025",
+    "bot": "#98754a",
+    "accent": "#a26e2d",
+    "luma": 0.405,
+    "topLuma": 0.234,
+    "dark": false
+  },
+  "49": {
+    "top": "#3f3811",
+    "mid": "#6a592b",
+    "bot": "#413215",
+    "accent": "#735d29",
+    "luma": 0.289,
+    "topLuma": 0.21,
+    "dark": true
+  },
+  "50": {
+    "top": "#413524",
+    "mid": "#343025",
+    "bot": "#694c30",
+    "accent": "#846537",
+    "luma": 0.281,
+    "topLuma": 0.214,
+    "dark": true
+  },
+  "51": {
+    "top": "#31231f",
+    "mid": "#413d40",
+    "bot": "#3f3b3c",
+    "accent": "#8c7464",
+    "luma": 0.295,
+    "topLuma": 0.152,
+    "dark": true
+  },
+  "52": {
+    "top": "#89927a",
+    "mid": "#7f725a",
+    "bot": "#b1a697",
+    "accent": "#b89778",
+    "luma": 0.532,
+    "topLuma": 0.551,
+    "dark": false
+  },
+  "53": {
+    "top": "#66575d",
+    "mid": "#3d3135",
+    "bot": "#624c48",
+    "accent": "#705151",
+    "luma": 0.307,
+    "topLuma": 0.361,
+    "dark": false
+  },
+  "54": {
+    "top": "#3c373c",
+    "mid": "#bcac9d",
+    "bot": "#ac9783",
+    "accent": "#cca880",
+    "luma": 0.491,
+    "topLuma": 0.224,
+    "dark": false
+  },
+  "55": {
+    "top": "#565339",
+    "mid": "#806e5c",
+    "bot": "#796858",
+    "accent": "#786b4f",
+    "luma": 0.391,
+    "topLuma": 0.317,
+    "dark": false
+  },
+  "56": {
+    "top": "#9b9895",
+    "mid": "#735b4c",
+    "bot": "#6b5540",
+    "accent": "#896649",
+    "luma": 0.465,
+    "topLuma": 0.599,
+    "dark": false
+  },
+  "57": {
+    "top": "#5f7890",
+    "mid": "#7b87a5",
+    "bot": "#4f78a0",
+    "accent": "#4a7aad",
+    "luma": 0.472,
+    "topLuma": 0.452,
+    "dark": false
+  },
+  "58": {
+    "top": "#2c3336",
+    "mid": "#454b4d",
+    "bot": "#252320",
+    "accent": "#b89362",
+    "luma": 0.22,
+    "dark": true
+  },
+  "59": {
+    "top": "#bcbfcc",
+    "mid": "#766353",
+    "bot": "#604d3b",
+    "accent": "#8c6248",
+    "luma": 0.507,
+    "topLuma": 0.751,
+    "dark": false
+  },
+  "60": {
+    "top": "#482d25",
+    "mid": "#8d6a56",
+    "bot": "#5e4835",
+    "accent": "#875435",
+    "luma": 0.392,
+    "topLuma": 0.205,
+    "dark": true
+  },
+  "61": {
+    "top": "#7c713b",
+    "mid": "#886f3a",
+    "bot": "#745c2b",
+    "accent": "#9b783b",
+    "luma": 0.439,
+    "topLuma": 0.432,
+    "dark": false
+  },
+  "62": {
+    "top": "#3c260f",
+    "mid": "#796456",
+    "bot": "#96786a",
+    "accent": "#855c44",
+    "luma": 0.384,
+    "topLuma": 0.165,
+    "dark": true
+  },
+  "63": {
+    "top": "#34302b",
+    "mid": "#564735",
+    "bot": "#7c6843",
+    "accent": "#b49c65",
+    "luma": 0.368,
+    "topLuma": 0.191,
+    "dark": true
+  },
+  "64": {
+    "top": "#22221a",
+    "mid": "#675f51",
+    "bot": "#6b6050",
+    "accent": "#765946",
+    "luma": 0.337,
+    "topLuma": 0.13,
+    "dark": true
+  },
+  "65": {
+    "top": "#696b6f",
+    "mid": "#675252",
+    "bot": "#39241f",
+    "accent": "#6c4c51",
+    "luma": 0.34,
+    "topLuma": 0.419,
+    "dark": false
+  },
+  "66": {
+    "top": "#6c674e",
+    "mid": "#957a52",
+    "bot": "#59452d",
+    "accent": "#9e7c4f",
+    "luma": 0.397,
+    "topLuma": 0.399,
+    "dark": false
+  },
+  "67": {
+    "top": "#7787a0",
+    "mid": "#758bac",
+    "bot": "#4b4849",
+    "accent": "#738baf",
+    "luma": 0.469,
+    "topLuma": 0.522,
+    "dark": false
+  },
+  "68": {
+    "top": "#544a27",
+    "mid": "#88713d",
+    "bot": "#5f4e27",
+    "accent": "#8d763d",
+    "luma": 0.39,
+    "topLuma": 0.286,
+    "dark": false
+  },
+  "69": {
+    "top": "#927d6a",
+    "mid": "#c8a388",
+    "bot": "#c7ac99",
+    "accent": "#c59a77",
+    "luma": 0.614,
+    "topLuma": 0.506,
+    "dark": false
+  },
+  "70": {
+    "top": "#5f5439",
+    "mid": "#6a5232",
+    "bot": "#5f351a",
+    "accent": "#6f4121",
+    "luma": 0.332,
+    "topLuma": 0.33,
+    "dark": false
+  }
+}

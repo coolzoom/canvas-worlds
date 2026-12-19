@@ -1,0 +1,16 @@
+{
+  "title": "Klinger Blue Hour (Helium)",
+  "titleZh": "蓝色时刻（Helium）",
+  "artist": "马克斯·克林洛",
+  "year": "1890",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

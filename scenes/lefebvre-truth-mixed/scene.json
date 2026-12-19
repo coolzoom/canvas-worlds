@@ -1,0 +1,16 @@
+{
+  "title": "Lefebvre Truth (Mixed)",
+  "titleZh": "真理女神（融合版）",
+  "artist": "朱尔斯·勒菲弗尔",
+  "year": "1870",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Rubens Arrival At Marseilles (Mixed)",
+  "titleZh": "玛丽·德·美第奇抵达马赛（融合版）",
+  "artist": "彼得·保罗·鲁本斯",
+  "year": "约1622",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

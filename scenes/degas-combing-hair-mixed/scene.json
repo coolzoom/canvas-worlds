@@ -1,0 +1,16 @@
+{
+  "title": "Degas Combing Hair (Mixed)",
+  "titleZh": "梳头女子（融合版）",
+  "artist": "德加",
+  "year": "约1886",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

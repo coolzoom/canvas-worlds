@@ -1,0 +1,16 @@
+{
+  "title": "Markov Fortune And Beggar (Mixed)",
+  "titleZh": "命运女神与乞丐（融合版）",
+  "artist": "A.J.马尔科夫",
+  "year": "1836",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

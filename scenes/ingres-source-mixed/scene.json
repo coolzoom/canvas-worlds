@@ -1,0 +1,16 @@
+{
+  "title": "Ingres Source (Mixed)",
+  "titleZh": "泉（融合版）",
+  "artist": "安格尔",
+  "year": "1856",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

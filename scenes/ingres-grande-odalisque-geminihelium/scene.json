@@ -1,0 +1,16 @@
+{
+  "title": "Ingres Grande Odalisque (Helium)",
+  "titleZh": "大宫女（Helium）",
+  "artist": "安格尔",
+  "year": "1814",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

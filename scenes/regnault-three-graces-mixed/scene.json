@@ -1,0 +1,16 @@
+{
+  "title": "Regnault Three Graces (Mixed)",
+  "titleZh": "美惠三美神（融合版）",
+  "artist": "巴龙·让·巴蒂斯特·勒尼奥",
+  "year": "1793",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

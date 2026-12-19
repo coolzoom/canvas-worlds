@@ -27,12 +27,24 @@ scenes/birth-of-venus-geminihelium/index.html
 scenes/birth-of-venus-geminihelium/venus-360.html
 scenes/birth-of-venus-geminihelium/venus-ensemble.html
 scenes/birth-of-venus-geminihelium/immersion/venus.bin
+scenes/birth-of-venus-mixed/index.html
+scenes/birth-of-venus-mixed/venus-360.html
+scenes/birth-of-venus-mixed/venus-ensemble.html
+scenes/birth-of-venus-mixed/immersion/venus.bin
 
 # Local study collection, original files and offline packages
 /collection/originals/
 /collection/gallery.html
 /collection/.cache/
+/collection-helium/gallery.html
+/collection-mixed/gallery.html
 /scenes/*-gpt6.3a/study.html
 /scenes/*-gpt6.3a/texture*.jpg
 /scenes/*-gpt6.3a/thumb.jpg
+/scenes/*-geminihelium/study.html
+/scenes/*-geminihelium/texture*.jpg
+/scenes/*-geminihelium/thumb.jpg
+/scenes/*-mixed/study.html
+/scenes/*-mixed/texture*.jpg
+/scenes/*-mixed/thumb.jpg
 /collection/progress.html

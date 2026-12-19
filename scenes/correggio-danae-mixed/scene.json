@@ -1,0 +1,16 @@
+{
+  "title": "Correggio Danae (Mixed)",
+  "titleZh": "达娜厄（融合版）",
+  "artist": "柯雷乔",
+  "year": "约1531",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

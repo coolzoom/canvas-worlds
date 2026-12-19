@@ -1,0 +1,16 @@
+{
+  "title": "Correggio Danae (Helium)",
+  "titleZh": "达娜厄（Helium）",
+  "artist": "柯雷乔",
+  "year": "约1531",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

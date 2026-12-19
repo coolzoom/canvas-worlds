@@ -1,0 +1,16 @@
+{
+  "title": "Boucher Setting Of Sun (Helium)",
+  "titleZh": "日落（Helium）",
+  "artist": "弗朗索瓦·布歇",
+  "year": "1753",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

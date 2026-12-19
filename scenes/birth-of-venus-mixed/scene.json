@@ -1,0 +1,21 @@
+{
+  "title": "The Birth of Venus (Mixed Edition)",
+  "titleZh": "维纳斯的诞生（GPT6.3a × Helium 融合版）",
+  "artist": "William-Adolphe Bouguereau",
+  "year": 1879,
+  "preview": "ensemble/preview.png",
+  "build": [
+    "build.mjs",
+    "immersion/sculpt.mjs",
+    "immersion/build.mjs",
+    "ensemble/build.mjs"
+  ],
+  "check": [
+    "ensemble/check.mjs"
+  ],
+  "pages": [
+    "venus-ensemble.html",
+    "index.html",
+    "venus-360.html"
+  ]
+}

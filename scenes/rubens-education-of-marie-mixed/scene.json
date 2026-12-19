@@ -1,0 +1,16 @@
+{
+  "title": "Rubens Education Of Marie (Mixed)",
+  "titleZh": "玛利亚·美狄奇的教育（融合版）",
+  "artist": "鲁本斯",
+  "year": "约1622",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Rubens Earth And Water (Mixed)",
+  "titleZh": "土与水（融合版）",
+  "artist": "彼得·保罗·鲁本斯",
+  "year": "约1618",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

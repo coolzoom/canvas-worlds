@@ -1,0 +1,16 @@
+{
+  "title": "Rubens Earth And Water (Helium)",
+  "titleZh": "土与水（Helium）",
+  "artist": "彼得·保罗·鲁本斯",
+  "year": "约1618",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

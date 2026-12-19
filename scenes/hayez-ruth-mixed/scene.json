@@ -1,0 +1,16 @@
+{
+  "title": "Hayez Ruth (Mixed)",
+  "titleZh": "路得（融合版）",
+  "artist": "海兹",
+  "year": "约1853",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

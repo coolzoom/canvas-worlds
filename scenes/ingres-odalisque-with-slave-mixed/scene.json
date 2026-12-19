@@ -1,0 +1,16 @@
+{
+  "title": "Ingres Odalisque With Slave (Mixed)",
+  "titleZh": "土尔其宫女与女奴（融合版）",
+  "artist": "安格尔",
+  "year": "约1840",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

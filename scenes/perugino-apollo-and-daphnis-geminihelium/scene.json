@@ -1,0 +1,16 @@
+{
+  "title": "Perugino Apollo And Daphnis (Helium)",
+  "titleZh": "阿波罗和玛息阿（Helium）",
+  "artist": "佩鲁基诺",
+  "year": "约1490",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

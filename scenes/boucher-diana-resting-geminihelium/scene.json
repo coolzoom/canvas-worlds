@@ -1,0 +1,16 @@
+{
+  "title": "Boucher Diana Resting (Helium)",
+  "titleZh": "戴安娜的休息（Helium）",
+  "artist": "弗朗索瓦·布歇",
+  "year": "1742",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}

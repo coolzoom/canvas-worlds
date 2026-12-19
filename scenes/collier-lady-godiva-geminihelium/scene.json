@@ -1,0 +1,16 @@
+{
+  "title": "Collier Lady Godiva (Helium)",
+  "titleZh": "马背上的Godiva夫人（Helium）",
+  "artist": "约翰·柯里",
+  "year": "1898",
+  "preview": "thumb.jpg",
+  "build": [
+    "build.mjs"
+  ],
+  "check": [
+    "check.mjs"
+  ],
+  "pages": [
+    "study.html"
+  ]
+}
