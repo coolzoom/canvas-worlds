@@ -1,0 +1,10 @@
+# Dawn Sky Panorama Prompts (Gemini Helium Edition)
+# Generated via built-in image-generator at 16:9 (1344x756 each), horizon-aligned at y=640
+# and circularly cosine-blended with 240px overlap into immersion/sky-360.jpg (2208x756).
+# Detected sun center in sky-360.jpg: u=0.3822, v=0.6296; horizon: v=0.8466.
+
+[dawn.jpg — front hemisphere facing -Z sunrise]
+19th-century French Academic Salon oil painting sky dome texture over an empty ancient Aegean dawn sea, luminous translucent oil glazes, soft scumbled brushstrokes. Soft cerulean and periwinkle blue zenith, billowing pearlescent opal-ivory and pale rose-peach cumulus towers, tender lavender-gray and mauve cloud shadows, creamy warm champagne morning sun low on the left casting delicate diagonal beams of honey light through soft pink-gold cloud gaps. Flat calm horizon near y=82%, hazy violet-blue mountain silhouettes, pale turquoise water below, matching pastel periwinkle-lavender edge haze. No figures, boats, buildings, birds, text, or borders.
+
+[west.jpg — rear hemisphere facing +Z opposite sunrise]
+19th-century French Academic Salon oil painting panoramic sky dome texture looking away from the sunrise over the ancient Aegean Sea. No sun, no moon, no stars visible anywhere. Expansive clear cerulean and silvery periwinkle blue sky across upper half with wispy ivory cirrus strokes; sculptural pearlescent ivory and soft apricot-rose billowing cumulus clouds rim-lit from the right with tender lavender-mauve and slate-blue shadows. Flat hazy horizon near y=85%, muted lilac distant islands, calm pale turquoise-silver sea strip below, matching pastel periwinkle-lavender edge mist. No figures, structures, birds, text, or borders.
