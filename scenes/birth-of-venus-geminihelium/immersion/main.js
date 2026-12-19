@@ -13,8 +13,8 @@ const rig = new T.Group(); rig.add(camera);
 const stereoCam = new T.StereoCamera(); stereoCam.aspect = 0.5; stereoCam.eyeSep = 0.064;
 
 const PLACES = [
-  { name: '海上初诞', yaw: 0, pitch: 0.06, radius: 6.1, fy: 1.72 },
-  { name: '女神侧影', yaw: -1.18, pitch: -0.02, radius: 5.1, fy: 1.78 },
+  { name: '海上初诞', yaw: 0, pitch: 0.05, radius: 5.4, fy: 1.88 },
+  { name: '女神侧影', yaw: -1.16, pitch: 0.02, radius: 4.5, fy: 1.92 },
   { name: '远海风帆', at: [-9.2, 1.9, -9.5], focus: [-18.5, 3.4, -24.5] },
   { name: '神殿晨光', at: [10.5, 3.1, -10.5], focus: [22.5, 5.8, -29.5] },
   { name: '海上画廊', at: [0, 2.35, 11.8], focus: [0, 3.65, 19.8] }

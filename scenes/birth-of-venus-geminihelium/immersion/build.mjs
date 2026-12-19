@@ -1,5 +1,6 @@
 import { build } from 'esbuild';
 import { readFileSync, writeFileSync } from 'node:fs';
+import { model } from '../ensemble/pack.mjs';
 
 const read = f => readFileSync('immersion/' + f, 'utf8');
 const { outputFiles } = await build({
@@ -11,8 +12,9 @@ const licensePath = new URL('../../../node_modules/three/LICENSE', import.meta.u
 const assets = [
   ['sky', 'immersion/sky-360.jpg'],
   ['photo', 'Bouguereau-1879.jpg'],
-  ['figure', 'immersion/venus.bin']
-].map(([id, f]) => `<script id="${id}" type="application/octet-stream">${b64(f)}</script>`).join('\n')
+  ['figure', null],
+  ['ao', 'immersion/venus.bin']
+].map(([id, f]) => `<script id="${id}" type="application/octet-stream">${f ? b64(f) : model}</script>`).join('\n')
   + `\n<!--\n${readFileSync(licensePath, 'utf8')}\n-->`;
 
 const html = read('page.html')
