@@ -1,0 +1,10 @@
+{
+  "title": "The Birth of Venus · Humanoit Figure Study",
+  "titleZh": "维纳斯的诞生 · Humanoit 人物试验",
+  "artist": "William-Adolphe Bouguereau",
+  "year": "1879",
+  "preview": "preview.png",
+  "build": ["build.mjs"],
+  "check": ["check.mjs"],
+  "pages": ["study.html"]
+}
